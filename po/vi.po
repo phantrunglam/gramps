@@ -33,7 +33,6 @@ msgstr "Canada"
 
 #: ../data/holidays.xml:84
 #, fuzzy
-#| msgid "Catalan"
 msgid "Catalonia"
 msgstr "Người Catalan"
 
@@ -191,7 +190,6 @@ msgstr "Ngày 8 của lễ Hanuka "
 
 #: ../data/holidays.xml:388
 #, fuzzy
-#| msgid "Italic"
 msgid "Italy"
 msgstr "Nghiêng "
 
@@ -221,7 +219,6 @@ msgstr "Thủy điển "
 
 #: ../data/holidays.xml:508
 #, fuzzy
-#| msgid "Turkish"
 msgid "Turkey"
 msgstr "Tiếng Thổ Nhĩ Kỳ "
 
@@ -469,10 +466,6 @@ msgstr ""
 
 #: ../data/tips.xml:21
 #, fuzzy
-#| msgid ""
-#| "<b>Inverted Filtering</b><br/>Filters can easily be reversed by using the "
-#| "'invert' option. For instance, by inverting the 'People with children' "
-#| "filter you can select all people without children."
 msgid ""
 "<b>Inverted Filtering</b><br/>Filters can easily be reversed by using the "
 "'invert' option \"Return values that do not match the filter rules\". For "
@@ -485,13 +478,6 @@ msgstr ""
 
 #: ../data/tips.xml:23
 #, fuzzy
-#| msgid ""
-#| "<b>Locating People</b><br/>By default, each surname in the People View is "
-#| "listed only once. By clicking on the arrow to the left of a name, the "
-#| "list will expand to show all individuals with that last name. To locate "
-#| "any Family Name from a long list, select a Family Name (not a person) and "
-#| "start typing. The view will jump to the first Family Name matching the "
-#| "letters you enter."
 msgid ""
 "<b>Locating People</b><br/>In the Grouped People View, each surname is "
 "listed only once. By clicking on the arrow to the left of a name, the list "
@@ -517,11 +503,6 @@ msgstr ""
 
 #: ../data/tips.xml:27
 #, fuzzy
-#| msgid ""
-#| "<b>Changing the Active Person</b><br/>Changing the Active Person in views "
-#| "is easy. In the Relationship view just click on anyone. In the Ancestry "
-#| "View doubleclick on the person or right click to select any of their "
-#| "spouses, siblings, children or parents."
 msgid ""
 "<b>Changing the Active Person</b><br/>Changing the Active Person in views is "
 "easy. In the Relationship view just click on anyone. In the Pedigree View "
@@ -777,13 +758,6 @@ msgstr ""
 
 #: ../data/tips.xml:65
 #, fuzzy
-#| msgid ""
-#| "<b>Improving Gramps</b><br/>Users are encouraged to request enhancements "
-#| "to Gramps. Requesting an enhancement can be done either through the "
-#| "gramps-users or gramps-devel mailing lists, or by going to http://"
-#| "bugs.gramps-project.org and creating a Feature Request. Filing a Feature "
-#| "Request is preferred but it can be good to discuss your ideas on the "
-#| "email lists."
 msgid ""
 "<b>Improving Gramps</b><br/>Users are encouraged to request enhancements to "
 "Gramps. Requesting an enhancement can be done either through the gramps-"
@@ -908,11 +882,6 @@ msgstr ""
 
 #: ../data/tips.xml:81
 #, fuzzy
-#| msgid ""
-#| "<b>Ancestor View</b><br/>The Ancestry View displays a traditional "
-#| "pedigree chart. Hold the mouse over an individual to see more information "
-#| "about them or right click on an individual to access other family members "
-#| "and settings. Play with the settings to see the different options."
 msgid ""
 "<b>Pedigree View</b><br/>The Pedigree View displays a traditional pedigree "
 "chart. Hold the mouse over an individual to see more information about them "
@@ -1024,10 +993,6 @@ msgstr ""
 
 #: ../data/tips.xml:99
 #, fuzzy
-#| msgid ""
-#| "<b>Reporting Bugs in Gramps</b><br/>The best way to report a bug in "
-#| "Gramps is to use the Gramps bug tracking system at http://bugs.gramps-"
-#| "project.org"
 msgid ""
 "<b>Reporting Bugs in Gramps</b><br/>The best way to report a bug in Gramps "
 "is to use the Gramps bug tracking system at &bugs_url;."
@@ -1038,9 +1003,6 @@ msgstr ""
 
 #: ../data/tips.xml:101
 #, fuzzy
-#| msgid ""
-#| "<b>The Gramps Homepage</b><br/>The Gramps homepage is at http://gramps-"
-#| "project.org/"
 msgid "<b>The Gramps Homepage</b><br/>The Gramps homepage is at &gramps_url;."
 msgstr ""
 "<b>Trang chủ Gramps</b><br/>Trang chủ Gramps tại http://gramps-project.org/ "
@@ -1163,10 +1125,6 @@ msgstr ""
 
 #: ../data/tips.xml:121
 #, fuzzy
-#| msgid ""
-#| "<b>Gramps Translators</b><br/>Gramps has been designed so that new "
-#| "translations can easily be added with little development effort. If you "
-#| "are interested in participating please email gramps-devel@lists.sf.net"
 msgid ""
 "<b>Gramps Translators</b><br/>Gramps has been designed so that new "
 "translations can easily be added with little development effort. If you are "
@@ -1228,11 +1186,6 @@ msgstr ""
 
 #: ../data/tips.xml:131
 #, fuzzy
-#| msgid ""
-#| "<b>The Gramps Software License</b><br/>You are free to use and share "
-#| "Gramps with others. Gramps is freely distributable under the GNU General "
-#| "Public License, see http://www.gnu.org/licenses/licenses.html#GPL to read "
-#| "about the rights and restrictions of this license."
 msgid ""
 "<b>The Gramps Software License</b><br/>You are free to use and share Gramps "
 "with others. Gramps is freely distributable under the GNU General Public "
@@ -1543,62 +1496,6 @@ msgstr ""
 
 #: ../gramps/cli/argparser.py:104
 #, fuzzy
-#| msgid ""
-#| "\n"
-#| "Example of usage of Gramps command line interface\n"
-#| "\n"
-#| "1. To import four databases (whose formats can be determined from their "
-#| "names)\n"
-#| "and then check the resulting database for errors, one may type:\n"
-#| "gramps -i file1.ged -i file2.gpkg -i ~/db3.gramps -i file4.wft -a tool -p "
-#| "name=check.\n"
-#| "\n"
-#| "2. To explicitly specify the formats in the above example, append "
-#| "filenames with appropriate -f options:\n"
-#| "gramps -i file1.ged -f gedcom -i file2.gpkg -f gramps-pkg -i ~/db3.gramps "
-#| "-f gramps-xml -i file4.wft -f wft -a tool -p name=check.\n"
-#| "\n"
-#| "3. To record the database resulting from all imports, supply -e flag\n"
-#| "(use -f if the filename does not allow Gramps to guess the format):\n"
-#| "gramps -i file1.ged -i file2.gpkg -e ~/new-package -f gramps-pkg\n"
-#| "\n"
-#| "4. To save any error messages of the above example into files outfile and "
-#| "errfile, run:\n"
-#| "gramps -i file1.ged -i file2.dpkg -e ~/new-package -f gramps-pkg >outfile "
-#| "2>errfile\n"
-#| "\n"
-#| "5. To import three databases and start interactive Gramps session with "
-#| "the result:\n"
-#| "gramps -i file1.ged -i file2.gpkg -i ~/db3.gramps\n"
-#| "\n"
-#| "6. To open a database and, based on that data, generate timeline report "
-#| "in PDF format\n"
-#| "putting the output into the my_timeline.pdf file:\n"
-#| "gramps -O 'Family Tree 1' -a report -p "
-#| "name=timeline,off=pdf,of=my_timeline.pdf\n"
-#| "\n"
-#| "7. To generate a summary of a database:\n"
-#| "gramps -O 'Family Tree 1' -a report -p name=summary\n"
-#| "\n"
-#| "8. Listing report options\n"
-#| "Use the name=timeline,show=all to find out about all available options "
-#| "for the timeline report.\n"
-#| "To find out details of a particular option, use show=option_name , e.g. "
-#| "name=timeline,show=off string.\n"
-#| "To learn about available report names, use name=show string.\n"
-#| "\n"
-#| "9. To convert a Family Tree on the fly to a .gramps xml file:\n"
-#| "gramps -O 'Family Tree 1' -e output.gramps -f gramps-xml\n"
-#| "\n"
-#| "10. To generate a web site into an other locale (in german):\n"
-#| "LANGUAGE=de_DE; LANG=de_DE.UTF-8 gramps -O 'Family Tree 1' -a report -p "
-#| "name=navwebpage,target=/../de\n"
-#| "\n"
-#| "11. Finally, to start normal interactive session type:\n"
-#| "gramps\n"
-#| "\n"
-#| "Note: These examples are for bash shell.\n"
-#| "Syntax may be different for other shells and for Windows.\n"
 msgid ""
 "\n"
 "Example of usage of Gramps command line interface\n"
@@ -2325,7 +2222,6 @@ msgstr "Tháng Ngày, Năm"
 #. Translators: Abbreviated month name, day, year
 #: ../gramps/gen/datehandler/_datedisplay.py:85
 #, fuzzy
-#| msgid "Month Day, Year"
 msgid "Mon Day, Year"
 msgstr "Tháng Ngày, Năm"
 
@@ -2337,7 +2233,6 @@ msgstr "Ngày Tháng Năm"
 #. Translators: Day, abbreviated month name, year
 #: ../gramps/gen/datehandler/_datedisplay.py:89
 #, fuzzy
-#| msgid "Day Month Year"
 msgid "Day Mon Year"
 msgstr "Ngày Tháng Năm"
 
@@ -3785,9 +3680,6 @@ msgstr "Dạng ngày tháng sai"
 
 #: ../gramps/gen/filters/rules/_changedsincebase.py:96
 #, fuzzy, python-format
-#| msgid ""
-#| "Only date-times in the iso format of yyyy-mm-dd hh:mm:ss, where the time "
-#| "part is optional, are accepted. %s does not satisfy."
 msgid ""
 "Only date-times in the ISO format of yyyy-mm-dd hh:mm:ss, where the time "
 "part is optional, are accepted. %s does not satisfy."
@@ -3965,13 +3857,11 @@ msgstr "Thẻ: "
 
 #: ../gramps/gen/filters/rules/_hasnotetagbase.py:55
 #, fuzzy
-#| msgid "Matches notes with the particular type "
 msgid "Objects with notes with a specified tag."
 msgstr "So ghi chú với kiểu cụ thể nào đó "
 
 #: ../gramps/gen/filters/rules/_hasnotetagbase.py:56
 #, fuzzy
-#| msgid "Matches a note with a specified Gramps ID"
 msgid "Matches notes with a specified tag"
 msgstr "So sánh một ghi chú với ID Gramp cụ thể "
 
@@ -3985,7 +3875,6 @@ msgstr "Loại ghi chú:"
 
 #: ../gramps/gen/filters/rules/_hasnotetypebase.py:55
 #, fuzzy
-#| msgid "Matches notes with the particular type "
 msgid "Objects with notes with the particular type"
 msgstr "So ghi chú với kiểu cụ thể nào đó "
 
@@ -4016,7 +3905,6 @@ msgstr "ID nguồn: "
 #: ../gramps/gen/filters/rules/_matchescitationfilterbase.py:33
 #: ../gramps/gui/editors/filtereditor.py:577
 #, fuzzy
-#| msgid "Citation Filter"
 msgid "Citation filter name:"
 msgstr "Bộ lọc trích dẫn"
 
@@ -4206,13 +4094,11 @@ msgstr ""
 
 #: ../gramps/gen/filters/rules/citation/_hasnotetag.py:44
 #, fuzzy
-#| msgid "Citations with the <tag>"
 msgid "Citations with a note with the <tag>"
 msgstr "Trích dẫn cùng <tag> "
 
 #: ../gramps/gen/filters/rules/citation/_hasnotetag.py:45
 #, fuzzy
-#| msgid "Matches a citation with a source with a specified Gramps ID"
 msgid "Matches citations with a note with a specified tag"
 msgstr "Đối chiếu một trích dẫn với nguồn với số ID Gramps cụ thể"
 
@@ -4233,19 +4119,16 @@ msgstr "Đối chiếu một trích dẫn với nguồn với số ID Gramps c�
 #: ../gramps/gen/filters/rules/source/_hasnotetag.py:46
 #: ../gramps/gen/filters/rules/source/_hasnotetype.py:49
 #, fuzzy
-#| msgid "Note Filters"
 msgid "Note filters"
 msgstr "Bộ lọc ghi chú "
 
 #: ../gramps/gen/filters/rules/citation/_hasnotetype.py:47
 #, fuzzy
-#| msgid "Citations with the <tag>"
 msgid "Citations with a note of type <type>"
 msgstr "Trích dẫn cùng <tag> "
 
 #: ../gramps/gen/filters/rules/citation/_hasnotetype.py:48
 #, fuzzy
-#| msgid "Matches a citation with a source with a specified Gramps ID"
 msgid "Matches citations with a note of the specified type"
 msgstr "Đối chiếu một trích dẫn với nguồn với số ID Gramps cụ thể"
 
@@ -4524,13 +4407,11 @@ msgstr "Người tham gia chính:"
 
 #: ../gramps/gen/filters/rules/event/_hasevent.py:56
 #, fuzzy
-#| msgid "Notes matching parameters"
 msgid "Events matching parameters"
 msgstr "Ghi chú khớp với thông số "
 
 #: ../gramps/gen/filters/rules/event/_hasevent.py:57
 #, fuzzy
-#| msgid "Matches Notes with particular parameters"
 msgid "Matches events with particular parameters"
 msgstr "So ghi chú với  một số thông số cụ thể nào đó "
 
@@ -4576,25 +4457,21 @@ msgstr "So sự kiện có ghi chú chứa từ khớp với câu bình thườn
 
 #: ../gramps/gen/filters/rules/event/_hasnotetag.py:44
 #, fuzzy
-#| msgid "Events with the <tag>"
 msgid "Events with a note with the <tag>"
 msgstr "Sự kiện với <tag> "
 
 #: ../gramps/gen/filters/rules/event/_hasnotetag.py:45
 #, fuzzy
-#| msgid "Matches events matched by the specified filter name"
 msgid "Matches events with a note with a specified tag"
 msgstr "So sự kiện khớp với tên lọc cụ thể nào đó "
 
 #: ../gramps/gen/filters/rules/event/_hasnotetype.py:47
 #, fuzzy
-#| msgid "Events with the <tag>"
 msgid "Events with a note of type <type>"
 msgstr "Sự kiện với <tag> "
 
 #: ../gramps/gen/filters/rules/event/_hasnotetype.py:48
 #, fuzzy
-#| msgid "Matches events matched by the specified filter name"
 msgid "Matches events with a note of the specified type"
 msgstr "So sự kiện khớp với tên lọc cụ thể nào đó "
 
@@ -4875,25 +4752,21 @@ msgstr ""
 
 #: ../gramps/gen/filters/rules/family/_hasnotetag.py:44
 #, fuzzy
-#| msgid "Families with father with the <name>"
 msgid "Families with a note with the <tag>"
 msgstr "Gia đình có cha với <name> "
 
 #: ../gramps/gen/filters/rules/family/_hasnotetag.py:45
 #, fuzzy
-#| msgid "Matches families matched by the specified filter name"
 msgid "Matches families with a note with a specified tag"
 msgstr "So gian đình khớp bởi tên bộ lọc cụ thể "
 
 #: ../gramps/gen/filters/rules/family/_hasnotetype.py:47
 #, fuzzy
-#| msgid "Families with father with the <name>"
 msgid "Families with a note of type <type>"
 msgstr "Gia đình có cha với <name> "
 
 #: ../gramps/gen/filters/rules/family/_hasnotetype.py:48
 #, fuzzy
-#| msgid "Matches families matched by the specified filter name"
 msgid "Matches families with a note of the specified type"
 msgstr "So gian đình khớp bởi tên bộ lọc cụ thể "
 
@@ -5184,25 +5057,21 @@ msgstr ""
 
 #: ../gramps/gen/filters/rules/media/_hasnotetag.py:44
 #, fuzzy
-#| msgid "Citations with the <tag>"
 msgid "Media with a note with the <tag>"
 msgstr "Trích dẫn cùng <tag> "
 
 #: ../gramps/gen/filters/rules/media/_hasnotetag.py:45
 #, fuzzy
-#| msgid "Matches families matched by the specified filter name"
 msgid "Matches media with a note with a specified tag"
 msgstr "So gian đình khớp bởi tên bộ lọc cụ thể "
 
 #: ../gramps/gen/filters/rules/media/_hasnotetype.py:44
 #, fuzzy
-#| msgid "Events with the <tag>"
 msgid "Media with a note of type <type>"
 msgstr "Sự kiện với <tag> "
 
 #: ../gramps/gen/filters/rules/media/_hasnotetype.py:45
 #, fuzzy
-#| msgid "Matches families matched by the specified filter name"
 msgid "Matches media with a note of a specified type"
 msgstr "So gian đình khớp bởi tên bộ lọc cụ thể "
 
@@ -5719,37 +5588,31 @@ msgstr "So người mà ghi chú chứa văn bản khớp với một biểu th�
 
 #: ../gramps/gen/filters/rules/person/_hasnotetag.py:44
 #, fuzzy
-#| msgid "People with the <Name type>"
 msgid "People with a note with the <tag>"
 msgstr "Người với <Name type> "
 
 #: ../gramps/gen/filters/rules/person/_hasnotetag.py:45
 #, fuzzy
-#| msgid "Matches people that are ancestors of a specified person"
 msgid "Matches people with a note with a specified tag"
 msgstr "So người là tổ tiên của người cụ thể nào đó "
 
 #: ../gramps/gen/filters/rules/person/_hasnotetype.py:47
 #, fuzzy
-#| msgid "People with the <Name type>"
 msgid "People with a note of type <type>"
 msgstr "Người với <Name type> "
 
 #: ../gramps/gen/filters/rules/person/_hasnotetype.py:48
 #, fuzzy
-#| msgid "Matches people that are ancestors of a specified person"
 msgid "Matches people with a note of the specified type"
 msgstr "So người là tổ tiên của người cụ thể nào đó "
 
 #: ../gramps/gen/filters/rules/person/_hasothergender.py:53
 #, fuzzy
-#| msgid "People with an alternate name"
 msgid "People who are neither male nor female"
 msgstr "Người với tên thay thế "
 
 #: ../gramps/gen/filters/rules/person/_hasothergender.py:55
 #, fuzzy
-#| msgid "Matches all people with unknown gender"
 msgid "Matches all people with other gender"
 msgstr "So với mọi người có giới tính không biết "
 
@@ -6380,25 +6243,21 @@ msgstr "So địa điểm có ghi chú chứa từ khớp với một diễn t�
 
 #: ../gramps/gen/filters/rules/place/_hasnotetag.py:44
 #, fuzzy
-#| msgid "Places with the <tag>"
 msgid "Places with a note with the <tag>"
 msgstr "Địa điểm với với <tag> "
 
 #: ../gramps/gen/filters/rules/place/_hasnotetag.py:45
 #, fuzzy
-#| msgid "Matches places matched by the specified filter name"
 msgid "Matches places with a note with a specified tag"
 msgstr "So địa điểm khớp với một tên bộ lọc cụ thể nào đó "
 
 #: ../gramps/gen/filters/rules/place/_hasnotetype.py:47
 #, fuzzy
-#| msgid "Places with the <tag>"
 msgid "Places with a note of type <type>"
 msgstr "Địa điểm với với <tag> "
 
 #: ../gramps/gen/filters/rules/place/_hasnotetype.py:48
 #, fuzzy
-#| msgid "Matches places matched by the specified filter name"
 msgid "Matches places with a note of the specified type"
 msgstr "So địa điểm khớp với một tên bộ lọc cụ thể nào đó "
 
@@ -6648,25 +6507,21 @@ msgstr "So kho có ghi chú chứa một văn bản khớp với một diễn đ
 
 #: ../gramps/gen/filters/rules/repository/_hasnotetag.py:44
 #, fuzzy
-#| msgid "Repositories with the <tag>"
 msgid "Repositories with a note with the <tag>"
 msgstr "Kho với <tag> "
 
 #: ../gramps/gen/filters/rules/repository/_hasnotetag.py:45
 #, fuzzy
-#| msgid "Matches sources matched by the specified filter name"
 msgid "Matches repositories with a note with a specified tag"
 msgstr "So nguồn thỏa với tên lọc cụ thể "
 
 #: ../gramps/gen/filters/rules/repository/_hasnotetype.py:44
 #, fuzzy
-#| msgid "Sources with the <tag>"
 msgid "Repositories with a note of type <type>"
 msgstr "Nguồn với <tag> "
 
 #: ../gramps/gen/filters/rules/repository/_hasnotetype.py:45
 #, fuzzy
-#| msgid "Matches sources matched by the specified filter name"
 msgid "Matches repositories with a note of a specified type"
 msgstr "So nguồn thỏa với tên lọc cụ thể "
 
@@ -6819,25 +6674,21 @@ msgstr "So nguồn có ghi chú chứa văn bản khớp một diễn tả thôn
 
 #: ../gramps/gen/filters/rules/source/_hasnotetag.py:44
 #, fuzzy
-#| msgid "Sources with the <tag>"
 msgid "Sources with a note with the <tag>"
 msgstr "Nguồn với <tag> "
 
 #: ../gramps/gen/filters/rules/source/_hasnotetag.py:45
 #, fuzzy
-#| msgid "Matches sources matched by the specified filter name"
 msgid "Matches sources with a note with a specified tag"
 msgstr "So nguồn thỏa với tên lọc cụ thể "
 
 #: ../gramps/gen/filters/rules/source/_hasnotetype.py:47
 #, fuzzy
-#| msgid "Sources with the <tag>"
 msgid "Sources with a note of type <type>"
 msgstr "Nguồn với <tag> "
 
 #: ../gramps/gen/filters/rules/source/_hasnotetype.py:48
 #, fuzzy
-#| msgid "Matches sources matched by the specified filter name"
 msgid "Matches sources with a note of the specified type"
 msgstr "So nguồn thỏa với tên lọc cụ thể "
 
@@ -6952,7 +6803,6 @@ msgstr "So nguồn có ghi chú là riêng tư "
 #: ../gramps/gui/viewmanager.py:624 ../gramps/gui/viewmanager.py:637
 #: ../gramps/gui/viewmanager.py:645
 #, fuzzy
-#| msgid "Family Sources"
 msgid "FamilySearch"
 msgstr "Nguồn gia đình "
 
@@ -6967,14 +6817,12 @@ msgstr ""
 #: ../gramps/gen/fs/compare/aggregate.py:199
 #: ../gramps/gui/fs/person/mixins/compare_gtk.py:623
 #, fuzzy
-#| msgid "initials"
 msgid "Essentials"
 msgstr "chữ cái đầu "
 
 #: ../gramps/gen/fs/compare/aggregate.py:204
 #: ../gramps/gui/fs/person/mixins/compare_gtk.py:627
 #, fuzzy
-#| msgid "Item name"
 msgid "Other names"
 msgstr "Tên mục "
 
@@ -7204,32 +7052,26 @@ msgstr ""
 
 #: ../gramps/gen/fs/constants.py:81 ../gramps/gen/fs/constants.py:82
 #, fuzzy
-#| msgid "the citation"
 msgid "Birth Registration"
 msgstr "trích dẫn "
 
 #: ../gramps/gen/fs/constants.py:83 ../gramps/gen/fs/constants.py:84
 #, fuzzy
-#| msgid "the citation"
 msgid "Death Registration"
 msgstr "trích dẫn "
 
 #: ../gramps/gen/fs/constants.py:85
 #, fuzzy
-#| msgctxt "localized lexeme inflections"
-#| msgid "February"
 msgid "Obituary"
 msgstr "Tháng hai"
 
 #: ../gramps/gen/fs/constants.py:86
 #, fuzzy
-#| msgid "Relationship"
 msgid "Citizenship"
 msgstr "Quan hệ "
 
 #: ../gramps/gen/fs/fs_import/places.py:143
 #, fuzzy
-#| msgid "Building display"
 msgid "Building FSID list for places"
 msgstr "Tạo hiển thị "
 
@@ -7310,25 +7152,21 @@ msgstr "Địa chỉ internet "
 
 #: ../gramps/gen/fs/person/mixins/cache.py:434
 #, fuzzy, python-format
-#| msgid "%(current)d of %(total)d"
 msgid "%(header)s (%(current)d/%(total)d)"
 msgstr "%(current)d trên %(total)d"
 
 #: ../gramps/gen/fs/person/mixins/cache.py:443
 #, fuzzy
-#| msgid "Import Family Tree"
 msgid "Loading FamilySearch person sources"
 msgstr "Nhập Cây gia đình"
 
 #: ../gramps/gen/fs/person/mixins/cache.py:451
 #, fuzzy
-#| msgid "Family relationships"
 msgid "Loading FamilySearch relationship sources"
 msgstr "Quan hệ của gia đình"
 
 #: ../gramps/gen/fs/sync_directions.py:493
 #, fuzzy, python-brace-format
-#| msgid "In-Memory"
 msgid "Memory: {t}"
 msgstr "Bộ-nhớ"
 
@@ -7336,7 +7174,6 @@ msgstr "Bộ-nhớ"
 #: ../gramps/gui/fs/sync_directions.py:600
 #: ../gramps/gui/fs/sync_directions.py:778
 #, fuzzy
-#| msgid "Date(s) missing"
 msgid "(missing)"
 msgstr "Ngày tháng thiếu "
 
@@ -7390,7 +7227,6 @@ msgstr ""
 #: ../gramps/gen/fs/sync_directions.py:1259
 #: ../gramps/gui/fs/sync_directions.py:1680
 #, fuzzy
-#| msgid "Created for %(author)s"
 msgid "Created from Gramps"
 msgstr "Tạo cho %(author)s"
 
@@ -7423,7 +7259,6 @@ msgstr ""
 
 #: ../gramps/gen/fs/utils/linking.py:48
 #, fuzzy
-#| msgid "Family Sources"
 msgid "FamilySearch tags"
 msgstr "Nguồn gia đình "
 
@@ -7808,14 +7643,12 @@ msgstr "Không có "
 
 #: ../gramps/gen/lib/childreftype.py:74
 #, fuzzy
-#| msgid "Birth"
 msgctxt "relationship"
 msgid "Birth"
 msgstr "Sinh "
 
 #: ../gramps/gen/lib/childreftype.py:75
 #, fuzzy
-#| msgid "Adopted"
 msgctxt "relationship"
 msgid "Adopted"
 msgstr "Được nhận làm con nuôi "
@@ -8015,7 +7848,6 @@ msgstr "Thẻ "
 
 #: ../gramps/gen/lib/date.py:304
 #, fuzzy, python-brace-format
-#| msgid "greater than %s years"
 msgid "greater than {number_of} year"
 msgid_plural "greater than {number_of} years"
 msgstr[0] "nhiều hơn %s năm"
@@ -8239,7 +8071,6 @@ msgstr ""
 
 #: ../gramps/gen/lib/date.py:2069
 #, fuzzy
-#| msgid "Stop"
 msgid "to"
 msgstr "Ngưng "
 
@@ -8369,7 +8200,6 @@ msgstr "Người đưa tin "
 
 #: ../gramps/gen/lib/eventroletype.py:81
 #, fuzzy
-#| msgid "parent2"
 msgid "Godparent"
 msgstr "cha mẹ2"
 
@@ -8382,7 +8212,6 @@ msgstr "Cha "
 
 #: ../gramps/gen/lib/eventroletype.py:86
 #, fuzzy
-#| msgid "Multiple parents"
 msgid "Multiple birth"
 msgstr "Nhiều cha mẹ "
 
@@ -8392,7 +8221,6 @@ msgstr ""
 
 #: ../gramps/gen/lib/eventroletype.py:88
 #, fuzzy
-#| msgid "Neighborhood"
 msgid "Neighbor"
 msgstr "cạnh bên"
 
@@ -8685,7 +8513,6 @@ msgstr "Kêt hôn thay thế "
 
 #: ../gramps/gen/lib/eventtype.py:243
 #, fuzzy
-#| msgid "Stillborn"
 msgid "Stillbirth"
 msgstr "Hư thai "
 
@@ -8927,8 +8754,6 @@ msgstr "hbỏ. "
 
 #: ../gramps/gen/lib/eventtype.py:293
 #, fuzzy
-#| msgctxt "Will abbreviation"
-#| msgid "will."
 msgctxt "Stillbirth abbreviation"
 msgid "still."
 msgstr "dchúc."
@@ -8984,14 +8809,12 @@ msgstr "Kết hôn dân sự "
 
 #: ../gramps/gen/lib/fs/familysearchsync.py:73
 #, fuzzy
-#| msgid "Family Sources"
 msgid "FamilySearch sync"
 msgstr "Nguồn gia đình "
 
 #: ../gramps/gen/lib/fs/familysearchsync.py:76 ../gramps/gui/fs/actions.py:801
 #: ../gramps/gui/fs/fs_import/options.py:38
 #, fuzzy
-#| msgid "Family ID"
 msgid "FamilySearch ID"
 msgstr "ID gia đình "
 
@@ -9001,7 +8824,6 @@ msgstr ""
 
 #: ../gramps/gen/lib/fs/familysearchsync.py:80
 #, fuzzy
-#| msgid "Status bar"
 msgid "Status timestamp"
 msgstr "Thanh tình trạng "
 
@@ -9023,7 +8845,6 @@ msgstr ""
 
 #: ../gramps/gen/lib/fs/familysearchsync.py:98
 #, fuzzy
-#| msgid "Config"
 msgid "Conflict"
 msgstr "Đặt cấu hình"
 
@@ -9093,19 +8914,16 @@ msgstr "Loại hình "
 
 #: ../gramps/gen/lib/grampstype.py:270
 #, fuzzy
-#| msgid "Custom filter"
 msgid "Custom type"
 msgstr "Lọc riêng "
 
 #: ../gramps/gen/lib/grampstype.py:271
 #, fuzzy
-#| msgid "Type face"
 msgid "Type code"
 msgstr "Kiểu chữ"
 
 #: ../gramps/gen/lib/ldsord.py:96
 #, fuzzy
-#| msgid "Initiatory (LDS)"
 msgid "Initiatory"
 msgstr "Tên bắt đầu (LDS)"
 
@@ -9347,7 +9165,6 @@ msgstr "%(first)s %(surname)s, %(suffix)s"
 
 #: ../gramps/gen/lib/nameorigintype.py:79
 #, fuzzy
-#| msgid "Unknown"
 msgctxt "Surname"
 msgid "Unknown"
 msgstr "Không biết "
@@ -9395,14 +9212,12 @@ msgstr "Mẫu hệ "
 
 #: ../gramps/gen/lib/nameorigintype.py:91
 #, fuzzy
-#| msgid "Occupation"
 msgctxt "Surname"
 msgid "Occupation"
 msgstr "Nghề nghiệp "
 
 #: ../gramps/gen/lib/nameorigintype.py:92
 #, fuzzy
-#| msgid "Location"
 msgctxt "Surname"
 msgid "Location"
 msgstr "Địa điểm "
@@ -9450,7 +9265,6 @@ msgstr "Nghiên cứu "
 
 #: ../gramps/gen/lib/notetype.py:87
 #, fuzzy
-#| msgid "Analyzing names"
 msgid "Analysis"
 msgstr "Phân tích tên "
 
@@ -9958,7 +9772,6 @@ msgstr ""
 #: ../gramps/gen/lib/styledtexttagtype.py:75
 #: ../gramps/gui/widgets/styledtexteditor.py:83
 #, fuzzy
-#| msgid "Superscript"
 msgid "Subscript"
 msgstr "Chữ nhô"
 
@@ -10144,7 +9957,6 @@ msgstr ""
 
 #: ../gramps/gen/plug/_pluginreg.py:119
 #, fuzzy
-#| msgid "Quick View"
 msgid "Quick view"
 msgstr "Xem nhanh "
 
@@ -10162,13 +9974,11 @@ msgstr "Xuất "
 
 #: ../gramps/gen/plug/_pluginreg.py:123
 #, fuzzy
-#| msgid "Doc creator"
 msgid "Document creator"
 msgstr "Tạo tài liệu văn bản "
 
 #: ../gramps/gen/plug/_pluginreg.py:124
 #, fuzzy
-#| msgid "Plugin lib"
 msgid "Plugin library"
 msgstr "Thư viện trình phụ trợ "
 
@@ -10184,7 +9994,6 @@ msgstr "Xem "
 
 #: ../gramps/gen/plug/_pluginreg.py:127
 #, fuzzy
-#| msgid "Relationship Calculator"
 msgid "Relationship calculator"
 msgstr "Tính toán mối quan hệ "
 
@@ -10207,13 +10016,11 @@ msgstr "Thêm qui luật "
 
 #: ../gramps/gen/plug/_pluginreg.py:132
 #, fuzzy
-#| msgid "Thumbnail"
 msgid "Thumbnailer"
 msgstr "Hình thu nhỏ"
 
 #: ../gramps/gen/plug/_pluginreg.py:133 ../gramps/gui/configure.py:1833
 #, fuzzy
-#| msgid "Publication Information"
 msgid "Citation formatter"
 msgstr "Thông tin ấn hành"
 
@@ -10443,9 +10250,6 @@ msgstr "Họ font chữ "
 
 #: ../gramps/gen/plug/docgen/graphdoc.py:182
 #, fuzzy, python-brace-format
-#| msgid ""
-#| "Choose the font family. If international characters don't show, use "
-#| "FreeSans font. FreeSans is available from: http://www.nongnu.org/freefont/"
 msgid ""
 "Choose the font family. If international characters don't show, use FreeSans "
 "font. FreeSans is available from: {freefont_url}"
@@ -10691,25 +10495,21 @@ msgstr ""
 
 #: ../gramps/gen/plug/docgen/treedoc.py:72
 #, fuzzy
-#| msgid "Finding Surnames"
 msgid "Given Nickname Surname"
 msgstr "Tìm họ "
 
 #: ../gramps/gen/plug/docgen/treedoc.py:73
 #, fuzzy
-#| msgid "Same Given Names"
 msgid "Surname Given Nickname"
 msgstr "Cùng tên "
 
 #: ../gramps/gen/plug/docgen/treedoc.py:74
 #, fuzzy
-#| msgid "Same Given Names"
 msgid "Surname, Given Nickname"
 msgstr "Cùng tên "
 
 #: ../gramps/gen/plug/docgen/treedoc.py:75
 #, fuzzy
-#| msgid "Finding Surnames"
 msgid "GivenNicknameSurname"
 msgstr "Tìm họ "
 
@@ -10719,13 +10519,11 @@ msgstr ""
 
 #: ../gramps/gen/plug/docgen/treedoc.py:80
 #, fuzzy
-#| msgid "Call Name"
 msgid "Call Name Only"
 msgstr "Tên gọi "
 
 #: ../gramps/gen/plug/docgen/treedoc.py:81
 #, fuzzy
-#| msgid "Given Name"
 msgid "Whole Given Name"
 msgstr "Tên"
 
@@ -10841,7 +10639,6 @@ msgstr ""
 
 #: ../gramps/gen/plug/docgen/treedoc.py:204
 #, fuzzy
-#| msgid "Name format"
 msgid "Name Format"
 msgstr "Mẫu thức tên "
 
@@ -11213,13 +11010,11 @@ msgstr "Chọn hình thức hiển thị tên "
 
 #: ../gramps/gen/plug/report/stdoptions.py:424 ../gramps/gui/configure.py:1632
 #, fuzzy
-#| msgid "Date format"
 msgid "Coordinates format"
 msgstr "Mẫu thức ngày tháng "
 
 #: ../gramps/gen/plug/report/stdoptions.py:427
 #, fuzzy
-#| msgid "Select the format to display names"
 msgid "Select the format to display coordinates"
 msgstr "Chọn hình thức hiển thị tên "
 
@@ -11551,49 +11346,41 @@ msgstr ""
 
 #: ../gramps/gen/utils/alive.py:354
 #, fuzzy
-#| msgid "Mother's Age"
 msgid "mother's age"
 msgstr "Tuổi của mẹ "
 
 #: ../gramps/gen/utils/alive.py:359
 #, fuzzy
-#| msgid "Father's Age"
 msgid "father's age"
 msgstr "Tuổi của cha "
 
 #: ../gramps/gen/utils/alive.py:363
 #, fuzzy
-#| msgid "death date"
 msgid "from death date"
 msgstr "ngày chết "
 
 #: ../gramps/gen/utils/alive.py:367
 #, fuzzy
-#| msgid "Mother's Age"
 msgid "mother's death"
 msgstr "Tuổi của mẹ "
 
 #: ../gramps/gen/utils/alive.py:372
 #, fuzzy
-#| msgid "Father's Age"
 msgid "father's death"
 msgstr "Tuổi của cha "
 
 #: ../gramps/gen/utils/alive.py:376
 #, fuzzy
-#| msgid "%(person)s, birth"
 msgid "person's death"
 msgstr "%(person)s, sinh"
 
 #: ../gramps/gen/utils/alive.py:383
 #, fuzzy
-#| msgid "Not siblings"
 msgid "oldest sibling's age"
 msgstr "Không phải anh em"
 
 #: ../gramps/gen/utils/alive.py:388
 #, fuzzy
-#| msgid "Not siblings"
 msgid "youngest sibling's age"
 msgstr "Không phải anh em"
 
@@ -11603,7 +11390,6 @@ msgstr ""
 
 #: ../gramps/gen/utils/alive.py:434
 #, fuzzy
-#| msgid "ancestor birth date"
 msgid "offset from birth date"
 msgstr "ngày sinh của một tổ tiên "
 
@@ -11635,57 +11421,48 @@ msgstr "sự kiện của bạn đời "
 
 #: ../gramps/gen/utils/alive.py:774
 #, fuzzy, python-brace-format
-#| msgid "Max descendant generations"
 msgid "descendant birth: {number_of} generation "
 msgid_plural "descendant birth: {number_of} generations "
 msgstr[0] "Số thế hệ hậu duệ tối đa"
 
 #: ../gramps/gen/utils/alive.py:797
 #, fuzzy, python-brace-format
-#| msgid "Max descendant generations"
 msgid "descendant death: {number_of} generation "
 msgid_plural "descendant death: {number_of} generations "
 msgstr[0] "Số thế hệ hậu duệ tối đa"
 
 #: ../gramps/gen/utils/alive.py:812
 #, fuzzy, python-format
-#| msgid "Database error: loop in %s's descendants"
 msgid "Database error: loop in descendants of %s."
 msgstr "Lỗi CSDL: lặp ở  con cháu %s's"
 
 #: ../gramps/gen/utils/alive.py:871
 #, fuzzy
-#| msgid "Death before birth"
 msgid "mother birth "
 msgstr "Chết trước khi sinh "
 
 #: ../gramps/gen/utils/alive.py:875 ../gramps/gen/utils/alive.py:881
 #, fuzzy
-#| msgid "Death before birth"
 msgid "father birth "
 msgstr "Chết trước khi sinh "
 
 #: ../gramps/gen/utils/alive.py:889 ../gramps/gen/utils/alive.py:920
 #, fuzzy
-#| msgid "Ancestor"
 msgid "ancestor "
 msgstr "Tổ tiên"
 
 #: ../gramps/gen/utils/alive.py:895
 #, fuzzy
-#| msgid "Compute death age"
 msgid "mother death "
 msgstr "Tính tuổi chết "
 
 #: ../gramps/gen/utils/alive.py:899 ../gramps/gen/utils/alive.py:905
 #, fuzzy
-#| msgid "Age at death"
 msgid "father death "
 msgstr "Tuổi khi chết "
 
 #: ../gramps/gen/utils/alive.py:978
 #, fuzzy, python-format
-#| msgid "Database error: loop in %s's ancestors"
 msgid "Database error: loop in ancestors of %s."
 msgstr "Lỗi CSDL:  vòng lặp ở tổ tiên %s"
 
@@ -11965,7 +11742,6 @@ msgstr ""
 
 #: ../gramps/gen/utils/place.py:99
 #, fuzzy
-#| msgid "Delete the selected citation"
 msgid "Degree, minutes, seconds notation"
 msgstr "Xóa trích dẫn đã chọn "
 
@@ -11995,7 +11771,6 @@ msgstr ""
 
 #: ../gramps/gen/utils/requirements.py:178
 #, fuzzy
-#| msgid "_Execute"
 msgid "Executables"
 msgstr "_Execute"
 
@@ -12008,7 +11783,6 @@ msgstr "không biết "
 #: ../gramps/gen/utils/string.py:52 ../gramps/gui/editors/editperson.py:365
 #: ../gramps/gui/filters/sidebar/_personsidebarfilter.py:113
 #, fuzzy
-#| msgid "Mother"
 msgctxt "gender"
 msgid "other"
 msgstr "Mẹ "
@@ -12412,11 +12186,6 @@ msgstr "Tiếng Hoa (truyền thống (phồn thể))"
 
 #: ../gramps/grampsapp.py:208
 #, fuzzy, python-format
-#| msgid ""
-#| "Your Python version does not meet the requirements. At least python "
-#| "%(v1)d.%(v2)d.%(v3)d is needed to start Gramps.\n"
-#| "\n"
-#| "Gramps will terminate now."
 msgid ""
 "Your Python version does not meet the requirements. At least Python %(v1)d."
 "%(v2)d.%(v3)d is needed to start Gramps.\n"
@@ -12444,7 +12213,6 @@ msgstr ""
 #: ../gramps/grampsapp.py:420 ../gramps/grampsapp.py:431
 #: ../gramps/grampsapp.py:453 ../gramps/grampsapp.py:461
 #, fuzzy
-#| msgid "Not found"
 msgid "not found"
 msgstr "Không tìm thấy"
 
@@ -12458,7 +12226,6 @@ msgstr ""
 
 #: ../gramps/grampsapp.py:439
 #, fuzzy
-#| msgid "Unstable"
 msgid "installed"
 msgstr "Không ổn định "
 
@@ -12469,17 +12236,11 @@ msgstr "Lỗi đặt cấu hình: "
 
 #: ../gramps/grampsapp.py:619
 #, fuzzy
-#| msgid "Error reading configuration"
 msgid "Could not read configuration"
 msgstr "Lỗi khi đọc cấu hình "
 
 #: ../gramps/grampsapp.py:626
 #, fuzzy, python-format
-#| msgid ""
-#| "A definition for the MIME-type %s could not be found \n"
-#| "\n"
-#| " Possibly the installation of Gramps was incomplete. Make sure the MIME-"
-#| "types of Gramps are properly installed."
 msgid ""
 "A definition for the media type %s could not be found \n"
 "\n"
@@ -12573,7 +12334,6 @@ msgstr "Bộ nhớ tạm "
 #: ../gramps/gui/clipboard.py:1379 ../gramps/gui/configure.py:220
 #: ../gramps/gui/editors/filtereditor.py:1232 ../gramps/gui/views/tags.py:397
 #, fuzzy
-#| msgid "Change is not immediate"
 msgid "Any changes are saved immediately"
 msgstr "Thay đổi không hiệu lực ngay "
 
@@ -13049,13 +12809,11 @@ msgstr ""
 
 #: ../gramps/gui/configure.py:1132
 #, fuzzy
-#| msgid "Duplicate Family"
 msgid "Direct FamilySearch"
 msgstr "Sao gia đình "
 
 #: ../gramps/gui/configure.py:1147
 #, fuzzy
-#| msgid "Author"
 msgid "Auth provider"
 msgstr "Tác giả "
 
@@ -13077,13 +12835,11 @@ msgstr ""
 
 #: ../gramps/gui/configure.py:1204
 #, fuzzy
-#| msgid "Family Sources"
 msgid "Enable FamilySearch integration"
 msgstr "Nguồn gia đình "
 
 #: ../gramps/gui/configure.py:1212
 #, fuzzy
-#| msgid "Generations"
 msgid "Integrations"
 msgstr "Thế hệ "
 
@@ -13155,7 +12911,6 @@ msgstr "_Bỏ "
 
 #: ../gramps/gui/configure.py:1585
 #, fuzzy
-#| msgid "Display as"
 msgid "Display Options"
 msgstr "Hiện là "
 
@@ -13192,7 +12947,6 @@ msgstr "Xem xét cha/mẹ như là họ"
 
 #: ../gramps/gui/configure.py:1719
 #, fuzzy
-#| msgid "Date format"
 msgid "Date format *"
 msgstr "Mẫu thức ngày tháng "
 
@@ -13210,7 +12964,6 @@ msgstr "Năm, tháng, ngày"
 
 #: ../gramps/gui/configure.py:1741
 #, fuzzy
-#| msgid "Age display precision (requires restart)"
 msgid "Age display precision *"
 msgstr "Mức độ rõ của tuổi hiển thị (cần khởi động lại)"
 
@@ -13221,7 +12974,6 @@ msgstr "Dùng góc bo tròn "
 
 #: ../gramps/gui/configure.py:1760
 #, fuzzy
-#| msgid "Display references for a %s"
 msgid "Display ages for events after death *"
 msgstr "Hiển thị tham chiếu %s "
 
@@ -13231,19 +12983,16 @@ msgstr "Lịch trên báo cáo "
 
 #: ../gramps/gui/configure.py:1789
 #, fuzzy
-#| msgid "Calendar on reports"
 msgid "Calendar on input"
 msgstr "Lịch trên báo cáo "
 
 #: ../gramps/gui/configure.py:1797
 #, fuzzy
-#| msgid "Shows previous page"
 msgid "On the previous day"
 msgstr "Hiển thị trang trước "
 
 #: ../gramps/gui/configure.py:1798
 #, fuzzy
-#| msgid "Shows the next page"
 msgid "On the next day"
 msgstr "Hiển thị trang kế "
 
@@ -13277,7 +13026,6 @@ msgstr "Thanh tình trạng "
 
 #: ../gramps/gui/configure.py:1840
 #, fuzzy
-#| msgid "Report Options"
 msgid ""
 "\n"
 "Input Options"
@@ -13301,7 +13049,6 @@ msgstr ""
 
 #: ../gramps/gui/configure.py:1894
 #, fuzzy
-#| msgid "_Data"
 msgid "Data"
 msgstr "_Số liệu "
 
@@ -13346,25 +13093,21 @@ msgstr ""
 
 #: ../gramps/gui/configure.py:2056
 #, fuzzy
-#| msgid "Calculating timeline..."
 msgid "Calculation limits"
 msgstr "Tính toán đường thời gian "
 
 #: ../gramps/gui/configure.py:2063
 #, fuzzy
-#| msgid "Date about range"
 msgid "Date 'about' year range: (date ± #)"
 msgstr "Ngày tháng trong khoảng "
 
 #: ../gramps/gui/configure.py:2071
 #, fuzzy
-#| msgid "Date after range"
 msgid "Date 'after' year range:  (date + #)"
 msgstr "Ngày tháng sau khoảng "
 
 #: ../gramps/gui/configure.py:2079
 #, fuzzy
-#| msgid "Date before range"
 msgid "Date 'before' year range: (date - #)"
 msgstr "Ngày tháng trước khoảng "
 
@@ -13374,7 +13117,6 @@ msgstr "Tuổi tối đa có thể sống được "
 
 #: ../gramps/gui/configure.py:2095
 #, fuzzy
-#| msgid "Max generations for relationships"
 msgid "Maximum generations to estimate age"
 msgstr "Số thế hệ tối đa cho quan hệ "
 
@@ -13406,7 +13148,6 @@ msgstr ""
 
 #: ../gramps/gui/configure.py:2151
 #, fuzzy
-#| msgid "Event Citations"
 msgid "Environment Settings"
 msgstr "Trích dẫn sự kiện"
 
@@ -13420,7 +13161,6 @@ msgstr ""
 
 #: ../gramps/gui/configure.py:2173
 #, fuzzy
-#| msgid "Remove Family Tree"
 msgid "Remember last Family Tree"
 msgstr "Bỏ cây gia đình"
 
@@ -13441,21 +13181,16 @@ msgstr "Ghi nhớ hiển thị xem lần cuối "
 
 #: ../gramps/gui/configure.py:2197
 #, fuzzy
-#| msgid "Enable spelling checker"
 msgid "Enable spell checker"
 msgstr "Kích hoạt trình kiểm tra chính tả "
 
 #: ../gramps/gui/configure.py:2202
 #, fuzzy
-#| msgid "Enable spelling checker"
 msgid "Enable the spelling checker for notes."
 msgstr "Kích hoạt trình kiểm tra chính tả "
 
 #: ../gramps/gui/configure.py:2213
 #, fuzzy, python-format
-#| msgid ""
-#| "GtkSpell not loaded. Spell checking will not be available.\n"
-#| "To build it for Gramps see %(gramps_wiki_build_spell_url)s"
 msgid ""
 "Gspell not loaded. Spell checking will not be available.\n"
 "To build it for Gramps see %(gramps_wiki_build_spell_url)s"
@@ -13465,7 +13200,6 @@ msgstr ""
 
 #: ../gramps/gui/configure.py:2225
 #, fuzzy
-#| msgid "Show text label beside Navigator buttons (requires restart)"
 msgid "Show text label beside Navigator buttons *"
 msgstr "Hiển thị văn bản nhãn ở nút Di chuyển (cần khởi động lại)"
 
@@ -13526,7 +13260,6 @@ msgstr "Chỉ dùng văn bản "
 
 #: ../gramps/gui/configure.py:2308
 #, fuzzy
-#| msgid "New addons only"
 msgid "Icons only"
 msgstr "Chỉ trình addon mới "
 
@@ -13536,7 +13269,6 @@ msgstr ""
 
 #: ../gramps/gui/configure.py:2315
 #, fuzzy
-#| msgid "_Toolbar"
 msgid "Toolbar Style"
 msgstr "_Thanh công cụ "
 
@@ -13586,7 +13318,6 @@ msgstr ""
 
 #: ../gramps/gui/configure.py:2363
 #, fuzzy
-#| msgid "Multiple Surnames"
 msgid "Multiple surname box height"
 msgstr "Nhiều họ"
 
@@ -13598,13 +13329,11 @@ msgstr ""
 
 #: ../gramps/gui/configure.py:2379
 #, fuzzy
-#| msgid "Notes Preview"
 msgid "Note preview length"
 msgstr "Xem trước ghi chú"
 
 #: ../gramps/gui/configure.py:2438
 #, fuzzy
-#| msgid "Database version"
 msgid "Database Setting"
 msgstr "Phiên bản db CSDL "
 
@@ -13614,7 +13343,6 @@ msgstr "Đầu sau của CSDL"
 
 #: ../gramps/gui/configure.py:2451
 #, fuzzy
-#| msgid "Database Information"
 msgid ""
 "\n"
 "Database Location"
@@ -13630,13 +13358,11 @@ msgstr "C"
 
 #: ../gramps/gui/configure.py:2475
 #, fuzzy
-#| msgid "Database Type"
 msgid "Database path"
 msgstr "Loại CSDL"
 
 #: ../gramps/gui/configure.py:2486
 #, fuzzy
-#| msgid "Backup on exit"
 msgid ""
 "\n"
 "Backup Management"
@@ -13682,7 +13408,6 @@ msgstr "Tự động sao lưu"
 
 #: ../gramps/gui/configure.py:2539
 #, fuzzy
-#| msgid "Family Tree Database path"
 msgid ""
 "\n"
 "Family Tree's Media path"
@@ -13690,7 +13415,6 @@ msgstr "Đường CSDL cây gia đình "
 
 #: ../gramps/gui/configure.py:2552
 #, fuzzy
-#| msgid "Cannot set base media path"
 msgid "Base media path"
 msgstr "Không thể đặt đường dẫn tập tin đa phương tiện cơ bản "
 
@@ -13703,7 +13427,6 @@ msgstr ""
 
 #: ../gramps/gui/configure.py:2585
 #, fuzzy
-#| msgid "Records"
 msgid "Tag Records"
 msgstr "Bản ghi "
 
@@ -13719,7 +13442,6 @@ msgstr ""
 
 #: ../gramps/gui/configure.py:2623
 #, fuzzy
-#| msgid "GEDCOM import"
 msgid ""
 "\n"
 "Source GEDCOM import"
@@ -13876,14 +13598,12 @@ msgstr ""
 
 #: ../gramps/gui/csvdialect.py:62
 #, fuzzy
-#| msgid "Tag"
 msgctxt "character"
 msgid "Tab"
 msgstr "Thẻ "
 
 #: ../gramps/gui/csvdialect.py:81
 #, fuzzy
-#| msgid "Check your installation."
 msgid "Choose your dialect"
 msgstr "Kiểm tra cài đặt. "
 
@@ -13981,7 +13701,6 @@ msgstr "Nhập Cây gia đình"
 
 #: ../gramps/gui/dbloader.py:407
 #, fuzzy
-#| msgid "All files"
 msgid "All supported files"
 msgstr "Mọi tập tin "
 
@@ -14427,19 +14146,16 @@ msgstr "Công cụ "
 
 #: ../gramps/gui/displaystate.py:422
 #, fuzzy
-#| msgid "Plugin Manager"
 msgid "Open Addon Manager"
 msgstr "Quản lý plugin "
 
 #: ../gramps/gui/displaystate.py:423 ../gramps/gui/plug/_windows.py:480
 #, fuzzy
-#| msgid "Addon Name"
 msgid "Addons"
 msgstr "Tên addon "
 
 #: ../gramps/gui/displaystate.py:428
 #, fuzzy
-#| msgid "Preferences"
 msgid "Open Preferences"
 msgstr "Tùy thích "
 
@@ -14590,7 +14306,6 @@ msgstr "Di chuyển địa chỉ đã chọn xuống "
 
 #: ../gramps/gui/editors/displaytabs/addrembedlist.py:78
 #, fuzzy
-#| msgid "Postal Code"
 msgid "Postal"
 msgstr "Mã bưu điện "
 
@@ -14723,7 +14438,6 @@ msgstr "Xóa "
 
 #: ../gramps/gui/editors/displaytabs/buttontab.py:73
 #, fuzzy
-#| msgid "Select an existing note"
 msgid "Select Existing"
 msgstr "Chọn một ghi chú đang có "
 
@@ -14764,7 +14478,6 @@ msgstr "Sửa một trích dẫn được chọn "
 
 #: ../gramps/gui/editors/displaytabs/citationembedlist.py:73
 #, fuzzy
-#| msgid "Add an existing citation or source"
 msgid "Select an existing citation or source"
 msgstr "Thêm một trích dẫn hay nguồn đang có "
 
@@ -14788,7 +14501,6 @@ msgstr "Ngày thứ hai"
 
 #: ../gramps/gui/editors/displaytabs/citationembedlist.py:90
 #, fuzzy
-#| msgid "Ignore Confidence"
 msgid "Sorted confidence"
 msgstr "Bỏ qua tính riêng tư "
 
@@ -14840,7 +14552,6 @@ msgstr "Sửa sự kiện gi ađình đã chọn hay sửa người "
 #: ../gramps/gui/editors/displaytabs/eventembedlist.py:67
 #: ../gramps/gui/editors/displaytabs/personeventembedlist.py:59
 #, fuzzy
-#| msgid "Select an existing note"
 msgid "Select an existing event"
 msgstr "Chọn một ghi chú đang có "
 
@@ -14901,37 +14612,31 @@ msgstr "%(groupname)s - %(groupnumber)d"
 
 #: ../gramps/gui/editors/displaytabs/gallerytab.py:89
 #, fuzzy
-#| msgid "Add a new media object"
 msgid "Add a new Media record"
 msgstr "Thêm một đối tượng đa phương tiện mới "
 
 #: ../gramps/gui/editors/displaytabs/gallerytab.py:90
 #, fuzzy
-#| msgid "Remove the selected person"
 msgid "Remove the selected Media record"
 msgstr "Xóa người được chọn"
 
 #: ../gramps/gui/editors/displaytabs/gallerytab.py:91
 #, fuzzy
-#| msgid "Edit the selected media object"
 msgid "Edit the selected Media record"
 msgstr "Chỉnh sửa đối tượng đa phương tiện "
 
 #: ../gramps/gui/editors/displaytabs/gallerytab.py:92
 #, fuzzy
-#| msgid "Select an existing media object"
 msgid "Select an existing Media record"
 msgstr "Chọn một đối tượng đa phương tiện đang có "
 
 #: ../gramps/gui/editors/displaytabs/gallerytab.py:93
 #, fuzzy
-#| msgid "Remove the selected person"
 msgid "Move the selected record Left"
 msgstr "Xóa người được chọn"
 
 #: ../gramps/gui/editors/displaytabs/gallerytab.py:94
 #, fuzzy
-#| msgid "Remove the selected person"
 msgid "Move the selected record right"
 msgstr "Xóa người được chọn"
 
@@ -15042,7 +14747,6 @@ msgstr "_Tên "
 
 #: ../gramps/gui/editors/displaytabs/nameembedlist.py:132
 #, fuzzy
-#| msgid "Preferred name"
 msgid "Set as Preferred name"
 msgstr "Tên ưa thích "
 
@@ -15230,7 +14934,6 @@ msgstr "Sửa một kho tư liệu được chọn "
 
 #: ../gramps/gui/editors/displaytabs/repoembedlist.py:58
 #, fuzzy
-#| msgid "Add an existing repository"
 msgid "Select an existing repository"
 msgstr "Thêm một kho tư liệu đang có "
 
@@ -15282,7 +14985,6 @@ msgstr "Di chuyển họ được chọn xuống "
 
 #: ../gramps/gui/editors/displaytabs/surnametab.py:79
 #, fuzzy
-#| msgid "Surname"
 msgctxt "Multiple surnames"
 msgid "Surname"
 msgstr "Họ "
@@ -15466,7 +15168,6 @@ msgstr ""
 
 #: ../gramps/gui/editors/editdate.py:82
 #, fuzzy
-#| msgid "Top"
 msgid "To"
 msgstr "Đỉnh "
 
@@ -15600,7 +15301,6 @@ msgstr "Sửa tham chiếu con "
 
 #: ../gramps/gui/editors/editfamily.py:130
 #, fuzzy
-#| msgid "Add an existing person as a child of the family"
 msgid "Select an existing person to add as child of the family"
 msgstr "Thêm một người đang có làm con của một gia đình "
 
@@ -15679,7 +15379,6 @@ msgstr "Sửa con "
 
 #: ../gramps/gui/editors/editfamily.py:224
 #, fuzzy
-#| msgid "Select an existing place"
 msgid "Select an existing person to add as child"
 msgstr "Chọn một nơi đang có "
 
@@ -16177,7 +15876,6 @@ msgstr "_Nữ "
 
 #: ../gramps/gui/editors/editperson.py:1236
 #, fuzzy
-#| msgid "Other"
 msgid "_Other"
 msgstr "Khác "
 
@@ -16226,9 +15924,6 @@ msgstr "Nơi  mới "
 #: ../gramps/gui/editors/editplace.py:267
 #: ../gramps/gui/editors/editplaceref.py:241
 #, fuzzy
-#| msgid ""
-#| "Invalid latitude\n"
-#| "(syntax: 18\\u00b09'48.21\"S, -18.2412 or -18:9:48.21)"
 msgid ""
 "Invalid latitude\n"
 "(syntax: 18°9'48.21\"S, -18.2412 or -18:9:48.21)"
@@ -16239,9 +15934,6 @@ msgstr ""
 #: ../gramps/gui/editors/editplace.py:275
 #: ../gramps/gui/editors/editplaceref.py:249
 #, fuzzy
-#| msgid ""
-#| "Invalid longitude\n"
-#| "(syntax: 18\\u00b09'48.21\"E, -18.2412 or -18:9:48.21)"
 msgid ""
 "Invalid longitude\n"
 "(syntax: 18°9'48.21\"E, -18.2412 or -18:9:48.21)"
@@ -16453,9 +16145,6 @@ msgstr "Bộ sửa địa chỉ internet "
 
 #: ../gramps/gui/editors/editurl.py:100
 #, fuzzy, python-brace-format
-#| msgid ""
-#| "The internet address as needed to navigate to it, eg. http://gramps-"
-#| "project.org"
 msgid "The internet address as needed to navigate to it, eg. {gramps_url}"
 msgstr "Địa chỉ Internet, thí dụ. Email, Web page, "
 
@@ -16594,14 +16283,6 @@ msgstr "Dùng biểu thức thông thường "
 
 #: ../gramps/gui/editors/filtereditor.py:653
 #, fuzzy
-#| msgid ""
-#| "Interpret the contents of string fields as regular expressions.\n"
-#| "A decimal point will match any character. A question mark will match zero "
-#| "or one occurences of the previous character or group. An asterisk will "
-#| "match zero or more occurences. A plus sign will match one or more "
-#| "occurences. Use parentheses to group expressions. Specify alternatives "
-#| "using a vertical bar. A caret will match the start of a line. A dollar "
-#| "sign will match the end of a line."
 msgid ""
 "Interpret the contents of string fields as regular expressions:\n"
 ".\tA decimal point will match any character.\n"
@@ -16633,7 +16314,6 @@ msgstr ""
 #: ../gramps/gui/filters/sidebar/_reposidebarfilter.py:88
 #: ../gramps/gui/filters/sidebar/_sourcesidebarfilter.py:72
 #, fuzzy
-#| msgid "Case sensitive:"
 msgid "Case sensitive"
 msgstr "Phân biệt chữ hoa/ thường:"
 
@@ -16714,25 +16394,21 @@ msgstr "Xóa bỏ bộ lọc "
 
 #: ../gramps/gui/editors/objectentries.py:305
 #, fuzzy
-#| msgid "To select a place, use drag-and-drop or use the buttons"
 msgid "To select a person, use drag-and-drop or use the buttons"
 msgstr "Để chọn một nơi, nhấp chuột vào nút để chọn một "
 
 #: ../gramps/gui/editors/objectentries.py:307
 #, fuzzy
-#| msgid "No place given, click button to select one"
 msgid "No person given, click button to select one"
 msgstr "Không có nơi nào được cho, nhấp nút để chọn  một "
 
 #: ../gramps/gui/editors/objectentries.py:308
 #, fuzzy
-#| msgid "Edit Person"
 msgid "Edit person"
 msgstr "Sửa người "
 
 #: ../gramps/gui/editors/objectentries.py:309
 #, fuzzy
-#| msgid "Select an existing place"
 msgid "Select an existing person"
 msgstr "Chọn một nơi đang có "
 
@@ -16743,7 +16419,6 @@ msgstr "Thêm người mới"
 
 #: ../gramps/gui/editors/objectentries.py:311
 #, fuzzy
-#| msgid "Remove version"
 msgid "Remove person"
 msgstr "Loại bỏ phiên bản "
 
@@ -17019,7 +16694,6 @@ msgstr ""
 #: ../gramps/gui/fs/actions.py:170 ../gramps/gui/fs/actions.py:171
 #: ../gramps/gui/fs/tools_window.py:356 ../gramps/gui/fs/tools_window.py:817
 #, fuzzy
-#| msgid "Family ID"
 msgid "Link FamilySearch ID"
 msgstr "ID gia đình "
 
@@ -17041,7 +16715,6 @@ msgstr ""
 #: ../gramps/gui/fs/actions.py:246
 #: ../gramps/gui/fs/person/mixins/sources_dialog.py:194
 #, fuzzy
-#| msgid "Import failed"
 msgid "Import selected"
 msgstr "Không nhập được "
 
@@ -17053,19 +16726,16 @@ msgstr ""
 #: ../gramps/gui/fs/actions.py:277 ../gramps/gui/fs/sync_directions.py:875
 #: ../gramps/gui/fs/sync_directions.py:1592
 #, fuzzy
-#| msgid "Select _None"
 msgid "Select none"
 msgstr "Không_chọn_gì "
 
 #: ../gramps/gui/fs/actions.py:278
 #, fuzzy
-#| msgid "Select a file"
 msgid "Select all new"
 msgstr "Chọn tập tin"
 
 #: ../gramps/gui/fs/actions.py:325
 #, fuzzy
-#| msgid "Already dead"
 msgid "Already in tree"
 msgstr "Đã mất "
 
@@ -17079,7 +16749,6 @@ msgstr ""
 
 #: ../gramps/gui/fs/actions.py:471
 #, fuzzy, python-format
-#| msgid " (%(birth_date)s - %(death_date)s)"
 msgid "%(birth)s - %(death)s"
 msgstr " (%(birth_date)s - %(death_date)s)"
 
@@ -17094,13 +16763,11 @@ msgstr ""
 
 #: ../gramps/gui/fs/actions.py:584
 #, fuzzy
-#| msgid "Select Person"
 msgid "selected person"
 msgstr "Chọn người "
 
 #: ../gramps/gui/fs/actions.py:630 ../gramps/gui/fs/actions.py:632
 #, fuzzy
-#| msgid "Import failed"
 msgid "Bulk import relatives"
 msgstr "Không nhập được "
 
@@ -17111,25 +16778,21 @@ msgstr "%(father)s [%(gramps_id)s]"
 
 #: ../gramps/gui/fs/actions.py:668 ../gramps/gui/fs/fs_import/options.py:42
 #, fuzzy
-#| msgid "Max ancestor generations"
 msgid "Ancestor generations"
 msgstr "Số thế hệ tổ tiên tối đa"
 
 #: ../gramps/gui/fs/actions.py:670
 #, fuzzy
-#| msgid "Number of generations:"
 msgid "Number of generations to import upward from the starting person."
 msgstr "Số thế hệ: "
 
 #: ../gramps/gui/fs/actions.py:675 ../gramps/gui/fs/fs_import/options.py:46
 #, fuzzy
-#| msgid "Max descendant generations"
 msgid "Descendant generations"
 msgstr "Số thế hệ hậu duệ tối đa"
 
 #: ../gramps/gui/fs/actions.py:677
 #, fuzzy
-#| msgid "Number of generations:"
 msgid "Number of generations to import downward from the starting person."
 msgstr "Số thế hệ: "
 
@@ -17145,7 +16808,6 @@ msgstr ""
 
 #: ../gramps/gui/fs/actions.py:688
 #, fuzzy
-#| msgid "Non existing person"
 msgid "Do not re-import existing people"
 msgstr "Người không tồn tại "
 
@@ -17161,7 +16823,6 @@ msgstr "Gồm nguồn"
 
 #: ../gramps/gui/fs/actions.py:695
 #, fuzzy
-#| msgid "Import Family Tree"
 msgid "Fetch and import FamilySearch sources."
 msgstr "Nhập Cây gia đình"
 
@@ -17173,13 +16834,11 @@ msgstr "Gồm cả ghi chú "
 
 #: ../gramps/gui/fs/actions.py:698
 #, fuzzy
-#| msgid "Import Family Tree"
 msgid "Fetch and import FamilySearch notes."
 msgstr "Nhập Cây gia đình"
 
 #: ../gramps/gui/fs/actions.py:700
 #, fuzzy
-#| msgid "Looking for broken parent relationships"
 msgid "Link imported parent/child relationships"
 msgstr "Đang tìm quan hệ cha mẹ bị mất "
 
@@ -17190,7 +16849,6 @@ msgstr ""
 
 #: ../gramps/gui/fs/actions.py:739 ../gramps/gui/fs/actions.py:741
 #, fuzzy
-#| msgid "Family Group Report"
 msgid "Start FamilySearch import"
 msgstr "Báo cáo nhóm gia đình "
 
@@ -17202,25 +16860,21 @@ msgstr ""
 
 #: ../gramps/gui/fs/actions.py:775
 #, fuzzy
-#| msgid "Web Family Tree export options"
 msgid "FamilySearch ID or person URL"
 msgstr "Tuỳ chọn xuất cây gia đình cho web"
 
 #: ../gramps/gui/fs/actions.py:776
 #, fuzzy
-#| msgid "Family ID"
 msgid "FamilySearch ID or URL"
 msgstr "ID gia đình "
 
 #: ../gramps/gui/fs/actions.py:781
 #, fuzzy
-#| msgid "_Delete Family"
 msgid "Name, date, place, or FamilySearch ID"
 msgstr "_Xóa gia đình"
 
 #: ../gramps/gui/fs/actions.py:782
 #, fuzzy
-#| msgid "Web Search"
 msgid "Search"
 msgstr "Truy tìm web "
 
@@ -17230,7 +16884,6 @@ msgstr ""
 
 #: ../gramps/gui/fs/actions.py:856
 #, fuzzy
-#| msgid "Family ID"
 msgid "FamilySearch ID ready."
 msgstr "ID gia đình "
 
@@ -17240,13 +16893,11 @@ msgstr ""
 
 #: ../gramps/gui/fs/actions.py:865
 #, fuzzy
-#| msgid "Duplicate Family"
 msgid "Searching FamilySearch..."
 msgstr "Sao gia đình "
 
 #: ../gramps/gui/fs/actions.py:880
 #, fuzzy, python-format
-#| msgid "Searching family names"
 msgid "Search failed: %(error)s"
 msgstr "Tìm tên gia đình "
 
@@ -17257,14 +16908,12 @@ msgstr ""
 
 #: ../gramps/gui/fs/actions.py:893
 #, fuzzy
-#| msgid "Family Citations"
 msgid "No FamilySearch people found."
 msgstr "Trích dẫn gia đình"
 
 #: ../gramps/gui/fs/actions.py:917
 #: ../gramps/gui/fs/person/mixins/compare_gtk.py:1138
 #, fuzzy
-#| msgid "Family Sources"
 msgid "FamilySearch person"
 msgstr "Nguồn gia đình "
 
@@ -17280,7 +16929,6 @@ msgstr ""
 
 #: ../gramps/gui/fs/actions.py:994
 #, fuzzy
-#| msgid "Center Person"
 msgid "Choose Starting Person"
 msgstr "Người trọng tâm "
 
@@ -17291,7 +16939,6 @@ msgstr "Không tìm thấy"
 
 #: ../gramps/gui/fs/actions.py:1012 ../gramps/gui/fs/actions.py:1073
 #, fuzzy
-#| msgid "family not complete"
 msgid "Bulk import complete."
 msgstr "gia đình không hoàn chỉnh "
 
@@ -17303,7 +16950,6 @@ msgstr ""
 
 #: ../gramps/gui/fs/actions.py:1104
 #, fuzzy, python-brace-format
-#| msgid "Sealed to Parents"
 msgid "Failed to fetch parents: {e}"
 msgstr "Cha mẹ đã làm lễ tục kết "
 
@@ -17318,7 +16964,6 @@ msgstr ""
 
 #: ../gramps/gui/fs/actions.py:1138
 #, fuzzy
-#| msgid "Import Text"
 msgid "Import parents"
 msgstr "Nhập văn bản"
 
@@ -17328,7 +16973,6 @@ msgstr ""
 
 #: ../gramps/gui/fs/actions.py:1157
 #, fuzzy
-#| msgid "Family Links"
 msgid "FamilySearch: Link parents"
 msgstr "Liên kết gia đình"
 
@@ -17352,7 +16996,6 @@ msgstr ""
 
 #: ../gramps/gui/fs/actions.py:1275
 #, fuzzy
-#| msgid "List children"
 msgid "Import children"
 msgstr "Liệt kê con cái"
 
@@ -17362,7 +17005,6 @@ msgstr ""
 
 #: ../gramps/gui/fs/actions.py:1299
 #, fuzzy
-#| msgid "Family Children"
 msgid "FamilySearch: Link children"
 msgstr "Con cái của gia đình "
 
@@ -17381,7 +17023,6 @@ msgstr ""
 
 #: ../gramps/gui/fs/actions.py:1442
 #, fuzzy
-#| msgid "Import Objects"
 msgid "Import spouse(s)"
 msgstr "Đối tượng nhập"
 
@@ -17391,7 +17032,6 @@ msgstr ""
 
 #: ../gramps/gui/fs/actions.py:1461
 #, fuzzy
-#| msgid "Family Links"
 msgid "FamilySearch: Link spouses"
 msgstr "Liên kết gia đình"
 
@@ -17419,7 +17059,6 @@ msgstr ""
 
 #: ../gramps/gui/fs/actions.py:1616 ../gramps/gui/fs/actions.py:1617
 #, fuzzy
-#| msgid "Family Sources"
 msgid "FamilySearch Tags"
 msgstr "Nguồn gia đình "
 
@@ -17455,7 +17094,6 @@ msgstr ""
 
 #: ../gramps/gui/fs/actions.py:1661
 #, fuzzy, python-brace-format
-#| msgid "Rename failed"
 msgid "Retag failed: {e}"
 msgstr "Đặt tên lại không được "
 
@@ -17475,13 +17113,11 @@ msgstr ""
 
 #: ../gramps/gui/fs/actions.py:1770
 #, fuzzy
-#| msgid "Bookmark this person"
 msgid "FamilySearch: Sync this person"
 msgstr "Đánh dấu người này"
 
 #: ../gramps/gui/fs/actions.py:1830
 #, fuzzy, python-brace-format
-#| msgid "Saving failed"
 msgid "Sync failed: {e}"
 msgstr "Không lưu được "
 
@@ -17502,7 +17138,6 @@ msgstr ""
 
 #: ../gramps/gui/fs/compare/options.py:46
 #, fuzzy
-#| msgid "Family Citations"
 msgid "FamilySearch Compare Options"
 msgstr "Trích dẫn gia đình"
 
@@ -17516,7 +17151,6 @@ msgstr ""
 
 #: ../gramps/gui/fs/compare/options.py:54
 #, fuzzy
-#| msgid "Shared Information"
 msgid "Force comparison"
 msgstr "Thông tin chia xẻ"
 
@@ -17543,7 +17177,6 @@ msgstr ""
 #: ../gramps/gui/fs/compare/window.py:214
 #: ../gramps/gui/fs/person/mixins/compare_gtk.py:1967
 #, fuzzy
-#| msgid "Family Colors"
 msgid "FamilySearch Compare"
 msgstr "Màu gia đình"
 
@@ -17574,19 +17207,16 @@ msgstr ""
 
 #: ../gramps/gui/fs/compare/window.py:283
 #, fuzzy
-#| msgid "Processing File"
 msgid "Processing list (2/2)"
 msgstr "Đang xử lý tập tin "
 
 #: ../gramps/gui/fs/compare/window.py:320
 #, fuzzy, python-format
-#| msgid "Not found"
 msgid "FS ID %s not found"
 msgstr "Không tìm thấy"
 
 #: ../gramps/gui/fs/fs_import/importer.py:59
 #, fuzzy
-#| msgid "Family Group Report"
 msgid "FamilySearch Import"
 msgstr "Báo cáo nhóm gia đình "
 
@@ -17596,7 +17226,6 @@ msgstr ""
 
 #: ../gramps/gui/fs/fs_import/importer.py:92
 #, fuzzy
-#| msgid "Youngest living person"
 msgid "Downloading person…"
 msgstr "Người trẻ nhất còn sống "
 
@@ -17606,7 +17235,6 @@ msgstr ""
 
 #: ../gramps/gui/fs/fs_import/importer.py:112
 #, fuzzy, python-format
-#| msgid "Submission: Generations of ancestors"
 msgid "Downloading %d generations of ancestors…"
 msgstr "Gửi: Các thế hệ tổ tiên"
 
@@ -17616,7 +17244,6 @@ msgstr ""
 
 #: ../gramps/gui/fs/fs_import/importer.py:123
 #, fuzzy, python-format
-#| msgid "Submission: Generations of descendants"
 msgid "Downloading %d generations of descendants…"
 msgstr "Gửi: Các thế hệ con cháu"
 
@@ -17638,7 +17265,6 @@ msgstr ""
 
 #: ../gramps/gui/fs/fs_import/importer.py:182
 #, fuzzy
-#| msgid "Import"
 msgid "Importing…"
 msgstr "Nhập "
 
@@ -17648,31 +17274,26 @@ msgstr ""
 
 #: ../gramps/gui/fs/fs_import/importer.py:195
 #, fuzzy
-#| msgid "Importing persons."
 msgid "Importing places…"
 msgstr "Nhập người."
 
 #: ../gramps/gui/fs/fs_import/importer.py:200
 #, fuzzy
-#| msgid "Importing persons."
 msgid "Importing persons… (9/11)"
 msgstr "Nhập người."
 
 #: ../gramps/gui/fs/fs_import/importer.py:201
 #, fuzzy
-#| msgid "Importing persons."
 msgid "Importing persons…"
 msgstr "Nhập người."
 
 #: ../gramps/gui/fs/fs_import/importer.py:207
 #, fuzzy
-#| msgid "Importing families"
 msgid "Importing families… (10/11)"
 msgstr "Nhập gia đình "
 
 #: ../gramps/gui/fs/fs_import/importer.py:209
 #, fuzzy
-#| msgid "Importing families"
 msgid "Importing families…"
 msgstr "Nhập gia đình "
 
@@ -17683,14 +17304,12 @@ msgstr ""
 
 #: ../gramps/gui/fs/fs_import/importer.py:220
 #, fuzzy
-#| msgid "Importing archive..."
 msgid "Importing children…"
 msgstr "Nhập tập tin lưu trữ..."
 
 #: ../gramps/gui/fs/fs_import/options.py:36
 #: ../gramps/gui/fs/fs_import/tool.py:42
 #, fuzzy
-#| msgid "Web Family Tree export options"
 msgid "FamilySearch Import Options"
 msgstr "Tuỳ chọn xuất cây gia đình cho web"
 
@@ -17700,19 +17319,16 @@ msgstr ""
 
 #: ../gramps/gui/fs/fs_import/options.py:43
 #, fuzzy
-#| msgid "Number of generations:"
 msgid "Number of generations to fetch upwards"
 msgstr "Số thế hệ: "
 
 #: ../gramps/gui/fs/fs_import/options.py:47
 #, fuzzy
-#| msgid "Number of generations:"
 msgid "Number of generations to fetch downwards"
 msgstr "Số thế hệ: "
 
 #: ../gramps/gui/fs/fs_import/options.py:51
 #, fuzzy
-#| msgid "Non existing person"
 msgid "Do not re-import existing persons"
 msgstr "Người không tồn tại "
 
@@ -17722,25 +17338,21 @@ msgstr ""
 
 #: ../gramps/gui/fs/fs_import/options.py:57
 #, fuzzy
-#| msgid "Include Source Information"
 msgid "Include spouse information"
 msgstr "Có đưa nguồn không. "
 
 #: ../gramps/gui/fs/fs_import/options.py:61
 #, fuzzy
-#| msgid "Birth source"
 msgid "Import sources"
 msgstr "Nguồn ngày sinh "
 
 #: ../gramps/gui/fs/fs_import/options.py:65
 #, fuzzy
-#| msgid "Importer"
 msgid "Import notes"
 msgstr "Nhập "
 
 #: ../gramps/gui/fs/fs_import/options.py:68
 #, fuzzy
-#| msgid "Repository"
 msgid "Verbosity"
 msgstr "Kho tư liệu "
 
@@ -17763,7 +17375,6 @@ msgstr ""
 #: ../gramps/gui/fs/person/mixins/sources_dialog.py:648
 #: ../gramps/gui/fs/sync_directions.py:887
 #, fuzzy
-#| msgid "Different database"
 msgid "Different"
 msgstr "CSDL khác "
 
@@ -17771,7 +17382,6 @@ msgstr "CSDL khác "
 #: ../gramps/gui/fs/person/mixins/compare_gtk.py:866
 #: ../gramps/gui/fs/sync_directions.py:889
 #, fuzzy
-#| msgid "Family Lines Graph"
 msgid "Only in Gramps"
 msgstr "Biểu đồ đường thẳng gia đình "
 
@@ -17804,7 +17414,6 @@ msgstr ""
 #: ../gramps/gui/fs/person/mixins/compare_gtk.py:831
 #: ../gramps/gui/fs/person/mixins/compare_gtk.py:1205
 #, fuzzy
-#| msgid "Current Name"
 msgid "Current Gramps"
 msgstr "Tên hiện tại "
 
@@ -17815,20 +17424,17 @@ msgstr ""
 
 #: ../gramps/gui/fs/person/mixins/compare_gtk.py:712
 #, fuzzy
-#| msgid "Family Lines Graph"
 msgid "Kept in Gramps"
 msgstr "Biểu đồ đường thẳng gia đình "
 
 #: ../gramps/gui/fs/person/mixins/compare_gtk.py:712
 #: ../gramps/gui/fs/person/mixins/compare_gtk.py:771
 #, fuzzy
-#| msgid "Remove child from family"
 msgid "Will copy from FamilySearch"
 msgstr "Xóa bỏ con khỏi gia đình "
 
 #: ../gramps/gui/fs/person/mixins/compare_gtk.py:774
 #, fuzzy
-#| msgid "Run selected tool"
 msgid "Review and select to copy"
 msgstr "Chạy công cụ được chọn "
 
@@ -17842,13 +17448,11 @@ msgstr ""
 
 #: ../gramps/gui/fs/person/mixins/compare_gtk.py:869
 #, fuzzy
-#| msgid "_Select All"
 msgid "Selectable"
 msgstr "_Chọn tất cả "
 
 #: ../gramps/gui/fs/person/mixins/compare_gtk.py:930
 #, fuzzy
-#| msgid "Family Gallery"
 msgid "Copy this FamilySearch value into Gramps"
 msgstr "Phòng trưng bài gia đình"
 
@@ -17866,7 +17470,6 @@ msgstr ""
 
 #: ../gramps/gui/fs/person/mixins/compare_gtk.py:982
 #, fuzzy
-#| msgid "Select a different person"
 msgid "The values are different."
 msgstr "Chọn một người khác "
 
@@ -17876,19 +17479,16 @@ msgstr ""
 
 #: ../gramps/gui/fs/person/mixins/compare_gtk.py:1120
 #, fuzzy
-#| msgid "Gramps package"
 msgid "Gramps person"
 msgstr "Gói phần mềm Gramps "
 
 #: ../gramps/gui/fs/person/mixins/compare_gtk.py:1237
 #, fuzzy
-#| msgid "Family Lines Graph"
 msgid "Result in Gramps"
 msgstr "Biểu đồ đường thẳng gia đình "
 
 #: ../gramps/gui/fs/person/mixins/compare_gtk.py:1603
 #, fuzzy
-#| msgid "Deleting the person will remove the person from the database."
 msgid "Could not resolve the selected person."
 msgstr "Xóa người ngày sẽ bỏ người đó ra khỏi CSDL"
 
@@ -17903,7 +17503,6 @@ msgstr ""
 #: ../gramps/gui/fs/person/mixins/compare_gtk.py:1733
 #: ../gramps/gui/fs/person/mixins/compare_gtk.py:1741
 #, fuzzy
-#| msgid "Family Colors"
 msgid "FamilySearch Compare/Merge"
 msgstr "Màu gia đình"
 
@@ -17914,13 +17513,11 @@ msgstr ""
 
 #: ../gramps/gui/fs/person/mixins/compare_gtk.py:1623
 #, fuzzy
-#| msgid "Merge"
 msgid "_Merge"
 msgstr "Hòa chung "
 
 #: ../gramps/gui/fs/person/mixins/compare_gtk.py:1634
 #, fuzzy
-#| msgid "Tag selected rows"
 msgid "FamilySearch: Merge selected rows"
 msgstr "Đánh thẻ dòng được chọn"
 
@@ -17941,7 +17538,6 @@ msgstr ""
 
 #: ../gramps/gui/fs/person/mixins/compare_gtk.py:1696
 #, fuzzy
-#| msgid "Select a person for the report"
 msgid "Select a person first."
 msgstr "Chọn một người để báo cáo "
 
@@ -17951,7 +17547,6 @@ msgstr ""
 
 #: ../gramps/gui/fs/person/mixins/compare_gtk.py:1716
 #, fuzzy
-#| msgid "Deleting the person will remove the person from the database."
 msgid "Could not resolve the selected person in the database."
 msgstr "Xóa người ngày sẽ bỏ người đó ra khỏi CSDL"
 
@@ -17962,14 +17557,12 @@ msgstr ""
 
 #: ../gramps/gui/fs/person/mixins/compare_gtk.py:1752
 #, fuzzy
-#| msgid "Remove child from family"
 msgid "Refresh from FamilySearch"
 msgstr "Xóa bỏ con khỏi gia đình "
 
 #: ../gramps/gui/fs/person/mixins/compare_gtk.py:1759
 #: ../gramps/gui/fs/person/mixins/compare_gtk.py:1840
 #, fuzzy
-#| msgid "Importing archive..."
 msgid "Import sources..."
 msgstr "Nhập tập tin lưu trữ..."
 
@@ -17985,7 +17578,6 @@ msgstr "Hòa chung "
 
 #: ../gramps/gui/fs/person/mixins/compare_gtk.py:1809
 #, fuzzy
-#| msgid "Details"
 msgid "Audit Details"
 msgstr "Chi tiết "
 
@@ -18013,7 +17605,6 @@ msgstr "Nguồn "
 
 #: ../gramps/gui/fs/person/mixins/compare_gtk.py:1838
 #, fuzzy
-#| msgid "Merge the selected notes"
 msgid "Merge selected"
 msgstr "Nhập ghi chú được chọn "
 
@@ -18024,7 +17615,6 @@ msgstr "Kích hoạt lại"
 
 #: ../gramps/gui/fs/person/mixins/compare_gtk.py:1968
 #, fuzzy
-#| msgid "Import Family Tree"
 msgid "Preparing FamilySearch sources"
 msgstr "Nhập Cây gia đình"
 
@@ -18034,7 +17624,6 @@ msgstr ""
 
 #: ../gramps/gui/fs/person/mixins/compare_gtk.py:1996
 #, fuzzy
-#| msgid "Processing File"
 msgid "Parsing source details (2/2)"
 msgstr "Đang xử lý tập tin "
 
@@ -18042,14 +17631,12 @@ msgstr "Đang xử lý tập tin "
 #: ../gramps/gui/fs/person/mixins/compare_gtk.py:2051
 #: ../gramps/gui/fs/sync_directions.py:454
 #, fuzzy
-#| msgid "Gramps database"
 msgid "Gramps date"
 msgstr "CSDL Gramps "
 
 #: ../gramps/gui/fs/person/mixins/compare_gtk.py:2018
 #: ../gramps/gui/fs/sync_directions.py:455
 #, fuzzy
-#| msgid "Gramplet"
 msgid "Gramps value"
 msgstr "Gramplet"
 
@@ -18057,21 +17644,18 @@ msgstr "Gramplet"
 #: ../gramps/gui/fs/person/mixins/compare_gtk.py:2054
 #: ../gramps/gui/fs/sync_directions.py:456
 #, fuzzy
-#| msgid "date"
 msgid "FS date"
 msgstr "ngày "
 
 #: ../gramps/gui/fs/person/mixins/compare_gtk.py:2020
 #: ../gramps/gui/fs/sync_directions.py:457
 #, fuzzy
-#| msgid "Family Gallery"
 msgid "FamilySearch value"
 msgstr "Phòng trưng bài gia đình"
 
 #: ../gramps/gui/fs/person/mixins/compare_gtk.py:2023
 #: ../gramps/gui/fs/sync_directions.py:460
 #, fuzzy
-#| msgid "Type"
 msgid "xType"
 msgstr "Loại hình "
 
@@ -18101,7 +17685,6 @@ msgstr ""
 
 #: ../gramps/gui/fs/person/mixins/compare_gtk.py:2040
 #, fuzzy
-#| msgid "Title"
 msgid "FS Title"
 msgstr "Chức danh "
 
@@ -18111,38 +17694,32 @@ msgstr ""
 
 #: ../gramps/gui/fs/person/mixins/compare_gtk.py:2052
 #, fuzzy
-#| msgid "Gramps item:"
 msgid "Gramps title"
 msgstr "Mục Gramps: "
 
 #: ../gramps/gui/fs/person/mixins/compare_gtk.py:2053
 #, fuzzy
-#| msgid "Gramps"
 msgid "Gramps URL"
 msgstr "Gramps"
 
 #: ../gramps/gui/fs/person/mixins/compare_gtk.py:2055
 #, fuzzy
-#| msgid "title"
 msgid "FS title"
 msgstr "Chức danh"
 
 #: ../gramps/gui/fs/person/mixins/compare_gtk.py:2056
 #, fuzzy
-#| msgid "Search URL"
 msgid "FS URL"
 msgstr "Tìm UHR "
 
 #: ../gramps/gui/fs/person/mixins/compare_gtk.py:2058
 #: ../gramps/gui/fs/person/mixins/sources_dialog.py:313
 #, fuzzy
-#| msgid "Contributions by"
 msgid "Contributor"
 msgstr "Đóng góp bởi"
 
 #: ../gramps/gui/fs/person/mixins/compare_gtk.py:2059
 #, fuzzy
-#| msgid "Modified: "
 msgid "Modified"
 msgstr "Được sửa "
 
@@ -18152,7 +17729,6 @@ msgstr ""
 
 #: ../gramps/gui/fs/person/mixins/compare_gtk.py:2074
 #, fuzzy, python-brace-format
-#| msgid "Import failed"
 msgid "Compare failed: {e}"
 msgstr "Không nhập được "
 
@@ -18160,13 +17736,11 @@ msgstr "Không nhập được "
 #: ../gramps/gui/fs/person/mixins/compare_gtk.py:2257
 #: ../gramps/gui/fs/person/mixins/compare_gtk.py:2272
 #, fuzzy
-#| msgid "Missing Given Name"
 msgid "(missing in Gramps)"
 msgstr "Thiếu tên "
 
 #: ../gramps/gui/fs/person/mixins/compare_gtk.py:2436
 #, fuzzy
-#| msgid "No mention"
 msgid "Mention"
 msgstr "Không đề cập"
 
@@ -18184,7 +17758,6 @@ msgstr ""
 
 #: ../gramps/gui/fs/person/mixins/helpers.py:90
 #, fuzzy
-#| msgid "Saving failed"
 msgid "Login failed."
 msgstr "Không lưu được "
 
@@ -18199,13 +17772,11 @@ msgstr ""
 #: ../gramps/gui/fs/person/mixins/sources_dialog.py:186
 #: ../gramps/gui/fs/person/mixins/sources_dialog.py:191
 #, fuzzy
-#| msgid "Import Family Tree"
 msgid "Import FamilySearch sources"
 msgstr "Nhập Cây gia đình"
 
 #: ../gramps/gui/fs/person/mixins/source_import.py:468
 #, fuzzy, python-brace-format
-#| msgid "%s could not be imported"
 msgid ""
 "Some sources could not be imported:\n"
 "{errs}"
@@ -18217,19 +17788,16 @@ msgstr ""
 
 #: ../gramps/gui/fs/person/mixins/sources_dialog.py:266
 #, fuzzy
-#| msgid "Selected"
 msgid "Detected"
 msgstr "Đã chọn "
 
 #: ../gramps/gui/fs/person/mixins/sources_dialog.py:284
 #, fuzzy
-#| msgid "Import"
 msgid "Import as"
 msgstr "Nhập "
 
 #: ../gramps/gui/fs/person/mixins/sources_dialog.py:295
 #, fuzzy
-#| msgid "Date"
 msgid "FS Date"
 msgstr "Ngày "
 
@@ -18241,32 +17809,27 @@ msgstr "Hình ảnh "
 
 #: ../gramps/gui/fs/person/mixins/sources_dialog.py:322
 #, fuzzy
-#| msgid "Person Gallery"
 msgid "To Person gallery"
 msgstr "Gallery cá nhân "
 
 #: ../gramps/gui/fs/person/mixins/sources_dialog.py:339
 #, fuzzy
-#| msgid "Action"
 msgid "Actions"
 msgstr "Việc làm "
 
 #: ../gramps/gui/fs/person/mixins/sources_dialog.py:342
 #, fuzzy
-#| msgid "Manage databases"
 msgid "Manage Images…"
 msgstr "Quản lý CSDL "
 
 #: ../gramps/gui/fs/person/mixins/sources_dialog.py:382
 #: ../gramps/gui/fs/person/mixins/sources_dialog.py:384
 #, fuzzy
-#| msgid "Manage databases"
 msgid "Manage images"
 msgstr "Quản lý CSDL "
 
 #: ../gramps/gui/fs/person/mixins/sources_dialog.py:390
 #, fuzzy
-#| msgid "Add a new source"
 msgid "Add from source…"
 msgstr "Thêm một nguồn "
 
@@ -18276,7 +17839,6 @@ msgstr ""
 
 #: ../gramps/gui/fs/person/mixins/sources_dialog.py:393
 #, fuzzy
-#| msgid "Check your installation."
 msgid "Choose file…"
 msgstr "Kiểm tra cài đặt. "
 
@@ -18286,25 +17848,21 @@ msgstr ""
 
 #: ../gramps/gui/fs/person/mixins/sources_dialog.py:396
 #, fuzzy
-#| msgid "Rename failed"
 msgid "Rename files"
 msgstr "Đặt tên lại không được "
 
 #: ../gramps/gui/fs/person/mixins/sources_dialog.py:397
 #, fuzzy
-#| msgid "Remove selected items?"
 msgid "Rename selected files on disk"
 msgstr "Bỏ mục được chọn? "
 
 #: ../gramps/gui/fs/person/mixins/sources_dialog.py:436
 #, fuzzy
-#| msgid "File extension"
 msgid "Filename (without extension)"
 msgstr "Mở rộng của site "
 
 #: ../gramps/gui/fs/person/mixins/sources_dialog.py:440
 #, fuzzy
-#| msgid "Expression:"
 msgid "Extension"
 msgstr "Biểu thức: "
 
@@ -18318,19 +17876,16 @@ msgstr ""
 
 #: ../gramps/gui/fs/person/mixins/sources_dialog.py:474
 #, fuzzy
-#| msgid "No map service is available."
 msgid "Image picker module is not available."
 msgstr "Không có dịch vụ bản đồ nào hiện hữu. "
 
 #: ../gramps/gui/fs/person/mixins/sources_dialog.py:481
 #, fuzzy
-#| msgid "Add Source (%s)"
 msgid "Add Source Image"
 msgstr "Thêm nguồn (%s) "
 
 #: ../gramps/gui/fs/person/mixins/sources_dialog.py:485
 #, fuzzy, python-brace-format
-#| msgid "Could not open file: %s"
 msgid ""
 "Could not open image picker:\n"
 "{e}"
@@ -18338,7 +17893,6 @@ msgstr "Không thể mở tập tin: %s "
 
 #: ../gramps/gui/fs/person/mixins/sources_dialog.py:503
 #, fuzzy
-#| msgid "Close file first"
 msgid "Choose image file(s)"
 msgstr "Đóng tập tin trước "
 
@@ -18352,7 +17906,6 @@ msgstr "Chọn "
 
 #: ../gramps/gui/fs/person/mixins/sources_dialog.py:598
 #, fuzzy, python-brace-format
-#| msgid "Rename failed"
 msgid ""
 "Rename failed for:\n"
 "{p}\n"
@@ -18363,7 +17916,6 @@ msgstr "Đặt tên lại không được "
 #: ../gramps/gui/fs/person/mixins/sources_dialog.py:631
 #: ../gramps/gui/fs/sync_directions.py:874
 #, fuzzy
-#| msgid "_Select All"
 msgid "Select all"
 msgstr "_Chọn tất cả "
 
@@ -18379,13 +17931,11 @@ msgstr ""
 
 #: ../gramps/gui/fs/sync_directions.py:208
 #, fuzzy
-#| msgid "Produced with Gramps"
 msgid "Overwrite with Gramps"
 msgstr "Được tạo ra bởi Gramps "
 
 #: ../gramps/gui/fs/sync_directions.py:210
 #, fuzzy
-#| msgid "Add a gramplet"
 msgid "Add from Gramps"
 msgstr "Thêm Gramplet "
 
@@ -18401,14 +17951,12 @@ msgstr "Nguồn chính "
 #: ../gramps/gui/fs/sync_directions.py:596
 #: ../gramps/gui/fs/sync_directions.py:622
 #, fuzzy, python-brace-format
-#| msgid "Note Filter"
 msgid "Note: {title}"
 msgstr "Lọc ghi chú "
 
 #: ../gramps/gui/fs/sync_directions.py:597
 #: ../gramps/gui/fs/sync_directions.py:623
 #, fuzzy
-#| msgid "title"
 msgid "(untitled)"
 msgstr "Chức danh"
 
@@ -18422,19 +17970,16 @@ msgstr ""
 #: ../gramps/gui/fs/sync_directions.py:761
 #: ../gramps/gui/fs/sync_directions.py:1289
 #, fuzzy
-#| msgid "Source filter name:"
 msgid "Source from Gramps"
 msgstr "Lọc tên nguồn: "
 
 #: ../gramps/gui/fs/sync_directions.py:772
 #, fuzzy
-#| msgid "_Delete Family"
 msgid "(deleted on FamilySearch)"
 msgstr "_Xóa gia đình"
 
 #: ../gramps/gui/fs/sync_directions.py:774
 #, fuzzy
-#| msgid "Submission: Family file"
 msgid "(missing on FamilySearch)"
 msgstr "Gửi: tập tin Cây gia đình"
 
@@ -18444,32 +17989,27 @@ msgstr ""
 
 #: ../gramps/gui/fs/sync_directions.py:783
 #, fuzzy, python-brace-format
-#| msgid "Source: Title"
 msgid "Source: {title}"
 msgstr "Nguồn: tiêu đề"
 
 #: ../gramps/gui/fs/sync_directions.py:806
 #: ../gramps/gui/fs/sync_directions.py:814
 #, fuzzy
-#| msgid "Select Family"
 msgid "Sync to FamilySearch"
 msgstr "Chọn gia đình "
 
 #: ../gramps/gui/fs/sync_directions.py:815
 #, fuzzy
-#| msgid "Select Family"
 msgid "Gramps to FamilySearch"
 msgstr "Chọn gia đình "
 
 #: ../gramps/gui/fs/sync_directions.py:821
 #, fuzzy
-#| msgid "Selected"
 msgid "Apply Selected"
 msgstr "Đã chọn "
 
 #: ../gramps/gui/fs/sync_directions.py:839
 #, fuzzy
-#| msgid "Family Sources"
 msgid "Choose FamilySearch updates"
 msgstr "Nguồn gia đình "
 
@@ -18486,7 +18026,6 @@ msgstr "<b>Thông báo cảnh báo</b> "
 
 #: ../gramps/gui/fs/sync_directions.py:891
 #, fuzzy
-#| msgid "No mention"
 msgid "Needs attention"
 msgstr "Không đề cập"
 
@@ -18500,7 +18039,6 @@ msgstr "Việc làm "
 
 #: ../gramps/gui/fs/sync_directions.py:995
 #, fuzzy
-#| msgid "Merge Family"
 msgid "Keep FamilySearch"
 msgstr "Hòa gia đình "
 
@@ -18510,7 +18048,6 @@ msgstr ""
 
 #: ../gramps/gui/fs/sync_directions.py:1021
 #, fuzzy, python-format
-#| msgid "%(current)d of %(total)d"
 msgid "%(selected)d of %(total)d selected"
 msgstr "%(current)d trên %(total)d"
 
@@ -18550,7 +18087,6 @@ msgstr ""
 
 #: ../gramps/gui/fs/sync_directions.py:1171
 #, fuzzy
-#| msgid "No parents found"
 msgid "No pushable differences found."
 msgstr "Không thấy cha mẹ "
 
@@ -18616,13 +18152,11 @@ msgstr ""
 
 #: ../gramps/gui/fs/sync_directions.py:1514
 #, fuzzy
-#| msgid "Include places"
 msgid "Include parents"
 msgstr "Đưa địa điểm vào "
 
 #: ../gramps/gui/fs/sync_directions.py:1515
 #, fuzzy
-#| msgid "Include spouses"
 msgid "Include spouse(s)"
 msgstr "Gồm cả bạn đời "
 
@@ -18635,25 +18169,21 @@ msgstr "Gồm trẻ con "
 
 #: ../gramps/gui/fs/sync_directions.py:1538
 #, fuzzy
-#| msgid "person"
 msgid "(person)"
 msgstr "người "
 
 #: ../gramps/gui/fs/sync_directions.py:1557
 #, fuzzy
-#| msgid "the person"
 msgid "This person: "
 msgstr "người"
 
 #: ../gramps/gui/fs/sync_directions.py:1585
 #, fuzzy
-#| msgid "Created by:"
 msgid "Create"
 msgstr "Tạo bởi: "
 
 #: ../gramps/gui/fs/sync_directions.py:1591
 #, fuzzy
-#| msgid "Select an existing note"
 msgid "Select all missing"
 msgstr "Chọn một ghi chú đang có "
 
@@ -18663,7 +18193,6 @@ msgstr ""
 
 #: ../gramps/gui/fs/sync_directions.py:1664
 #, fuzzy
-#| msgid "Deleting the person will remove the person from the database."
 msgid "Could not resolve this person from the database."
 msgstr "Xóa người ngày sẽ bỏ người đó ra khỏi CSDL"
 
@@ -18687,7 +18216,6 @@ msgstr ""
 
 #: ../gramps/gui/fs/sync_directions.py:1878
 #, fuzzy
-#| msgid "No matches found"
 msgid "Nothing was exported."
 msgstr "Không thấy khớp "
 
@@ -18698,49 +18226,41 @@ msgstr ""
 
 #: ../gramps/gui/fs/tools_window.py:331
 #, fuzzy
-#| msgid "Family To Do"
 msgid "FamilySearch Tools"
 msgstr "Việc sẽ làm của Gia đình"
 
 #: ../gramps/gui/fs/tools_window.py:350 ../gramps/gui/fs/tools_window.py:770
 #, fuzzy
-#| msgid "Edit Person (%s)"
 msgid "Editor person: (none)"
 msgstr "Sửa người (%s) "
 
 #: ../gramps/gui/fs/tools_window.py:378
 #, fuzzy
-#| msgid "Person Citations"
 msgid "Single Person Actions"
 msgstr "Trích dẫn người"
 
 #: ../gramps/gui/fs/tools_window.py:382
 #, fuzzy
-#| msgid "Action"
 msgid "Bulk Actions"
 msgstr "Việc làm "
 
 #: ../gramps/gui/fs/tools_window.py:388
 #, fuzzy
-#| msgid "Import failed"
 msgid "Import relatives"
 msgstr "Không nhập được "
 
 #: ../gramps/gui/fs/tools_window.py:392
 #, fuzzy
-#| msgid "Import Pro-Gen"
 msgid "Import Parents"
 msgstr "Nhập Pro-Gen"
 
 #: ../gramps/gui/fs/tools_window.py:393
 #, fuzzy
-#| msgid "Indent Spouses"
 msgid "Import Spouse"
 msgstr "Thụt bạn đời "
 
 #: ../gramps/gui/fs/tools_window.py:394
 #, fuzzy
-#| msgid "Import failed"
 msgid "Import Children"
 msgstr "Không nhập được "
 
@@ -18751,43 +18271,36 @@ msgstr "Các ứng dụng "
 
 #: ../gramps/gui/fs/tools_window.py:402
 #, fuzzy
-#| msgid "Cleared"
 msgid "Clear Cache"
 msgstr "Xóa bỏ "
 
 #: ../gramps/gui/fs/tools_window.py:408
 #, fuzzy
-#| msgid "All generations"
 msgid "Import multiple generations"
 msgstr "Mọi thế hệ "
 
 #: ../gramps/gui/fs/tools_window.py:412
 #, fuzzy
-#| msgid "Import failed"
 msgid "Bulk Import Relatives"
 msgstr "Không nhập được "
 
 #: ../gramps/gui/fs/tools_window.py:414
 #, fuzzy
-#| msgid "Matches all descendants for the specified person"
 msgid "Import ancestors and descendants from the selected FamilySearch person."
 msgstr "So mọi con cháu của một người cụ thể "
 
 #: ../gramps/gui/fs/tools_window.py:422
 #, fuzzy
-#| msgid "Tags"
 msgid "Tags..."
 msgstr "Thẻ "
 
 #: ../gramps/gui/fs/tools_window.py:534
 #, fuzzy
-#| msgid "Person Citations"
 msgid "Person actions"
 msgstr "Trích dẫn người"
 
 #: ../gramps/gui/fs/tools_window.py:544
 #, fuzzy
-#| msgid "Co_mpare"
 msgid "Compare"
 msgstr "So_sánh "
 
@@ -18805,7 +18318,6 @@ msgstr ""
 
 #: ../gramps/gui/fs/tools_window.py:559
 #, fuzzy
-#| msgid "Select Family"
 msgid "Export to FamilySearch"
 msgstr "Chọn gia đình "
 
@@ -18822,19 +18334,16 @@ msgstr "%(father)s [%(gramps_id)s]"
 
 #: ../gramps/gui/fs/tools_window.py:791
 #, fuzzy, python-format
-#| msgid "Person: %(name)s"
 msgid "Editor person: %(name)s"
 msgstr "Cá nhân: %(name)s "
 
 #: ../gramps/gui/fs/tools_window.py:809
 #, fuzzy
-#| msgid "Family ID"
 msgid "Add FamilySearch ID"
 msgstr "ID gia đình "
 
 #: ../gramps/gui/fs/tools_window.py:815
 #, fuzzy
-#| msgid "Family ID"
 msgid "Edit FamilySearch ID"
 msgstr "ID gia đình "
 
@@ -18845,25 +18354,21 @@ msgstr ""
 
 #: ../gramps/gui/fs/utils/index.py:57 ../gramps/gui/fs/utils/index.py:61
 #, fuzzy, python-format
-#| msgid "Family places for %s"
 msgid "FamilySearch duplicate ID: %s "
 msgstr "Địa điểm gia đình cho %s"
 
 #: ../gramps/gui/fs/utils/index.py:60
 #, fuzzy
-#| msgid "Duplicate Family"
 msgid "Duplicate FSFTID"
 msgstr "Sao gia đình "
 
 #: ../gramps/gui/fs/utils/index.py:62
 #, fuzzy
-#| msgid "Continue"
 msgid "_Continue warning"
 msgstr "Tiếp tục "
 
 #: ../gramps/gui/fs/utils/index.py:63
 #, fuzzy
-#| msgid "Undo history warning"
 msgid "_Stop warning"
 msgstr "Bỏ cảnh báo lịch sử "
 
@@ -19387,10 +18892,6 @@ msgstr "Mật: "
 
 #: ../gramps/gui/glade/editcitation.glade:182
 #, fuzzy
-#| msgid ""
-#| "The date of the entry in the source you are referencing, e.g. the date a "
-#| "house was visited during a census, or the date an entry was made in a "
-#| "birth log/registry. "
 msgid ""
 "The date of the entry in the source you are referencing, e.g. the date a "
 "house was visited during a census, or the date an entry was made in a birth "
@@ -19607,7 +19108,6 @@ msgstr "Bỏ thay đổi và đóng cửa sổ "
 #: ../gramps/gui/glade/editfamily.glade:116
 #: ../gramps/gui/glade/editfamily.glade:379
 #, fuzzy
-#| msgid "Name:"
 msgctxt "family"
 msgid "Name:"
 msgstr "Tên:"
@@ -19768,12 +19268,6 @@ msgstr "Xem trước hình "
 
 #: ../gramps/gui/glade/editmedia.glade:203
 #, fuzzy
-#| msgid ""
-#| "Path of the media object on your computer.\n"
-#| "Gramps does not store the media internally, it only stores the path! Set "
-#| "the 'Relative Path' in the Preferences to avoid retyping the common base "
-#| "directory where all your media is stored. The 'Media Manager' tool can "
-#| "help managing paths of a collection of media objects. "
 msgid ""
 "Path of the media object on your computer.\n"
 "Gramps does not store the media internally, it only stores the path! Set the "
@@ -19899,7 +19393,6 @@ msgstr "Nhận biết dạng của tên là gì, thí dụ: Tên khai sinh, tên
 #: ../gramps/gui/glade/editname.glade:189
 #: ../gramps/gui/glade/editperson.glade:132
 #, fuzzy
-#| msgid "_Given:"
 msgctxt "Given names"
 msgid "_Given:"
 msgstr "_Đặt "
@@ -19955,7 +19448,6 @@ msgstr "Một tên mô tả đặt thay cho hay thêm vào với ten6 chính th�
 
 #: ../gramps/gui/glade/editname.glade:348
 #, fuzzy
-#| msgid "Given Name(s) "
 msgid "Given Name(s)"
 msgstr "Tên"
 
@@ -20235,8 +19727,6 @@ msgstr ""
 #: ../gramps/gui/glade/editplace.glade:239
 #: ../gramps/gui/glade/editplaceref.glade:395
 #, fuzzy
-#| msgid ""
-#| "Field used to paste info from a web page like google, openstreetmap, ... "
 msgid "Field used to paste info from a web page like Google, OpenStreetMap..."
 msgstr ""
 "Trường dùng để dán thông tin từ trang web như google, openstreetmap, ..."
@@ -20254,7 +19744,6 @@ msgstr "Mã liên kết với nơi này. Thí dụ Mã nước hay mã bưu đi�
 #: ../gramps/gui/glade/editplace.glade:379
 #: ../gramps/gui/glade/editplaceref.glade:416
 #, fuzzy
-#| msgid "What type of place this is. Eg 'Country', 'City', ... ."
 msgid "What type of place this is. Eg 'Country', 'City', ..."
 msgstr "Kiểu địa điểm gì đây. Thí dụ: 'Quận', 'Thành phố', ..."
 
@@ -20663,7 +20152,6 @@ msgstr "Cá nhân 2"
 #: ../gramps/gui/glade/mergeperson.glade:218
 #: ../gramps/gui/glade/mergeperson.glade:233
 #, fuzzy
-#| msgid "Name:"
 msgctxt "person"
 msgid "Name:"
 msgstr "Tên:"
@@ -21192,14 +20680,6 @@ msgstr "Hiện có bản cập nhật addon Gramps"
 
 #: ../gramps/gui/glade/updateaddons.glade:87
 #, fuzzy
-#| msgid ""
-#| "Gramps comes with a core set of plugins which provide all of the "
-#| "necessary features. However, you can extend this functionality with "
-#| "additional Addons. These addons provide reports, listings, views, "
-#| "gramplets, and more. Here you can select among the available extra "
-#| "addons, they will be retrieved from the internet off of the Gramps "
-#| "website, and installed locally on your computer. If you close this dialog "
-#| "now, you can install addons later from the menu under Edit -> Preferences."
 msgid ""
 "Gramps comes with a core set of plugins which provide all of the necessary "
 "features. However, you can extend this functionality with additional Addons. "
@@ -21279,7 +20759,6 @@ msgstr "_Về "
 
 #: ../gramps/gui/grampsgui.py:57
 #, fuzzy
-#| msgid "Add Partner..."
 msgid "_Addon Manager..."
 msgstr "Thêm bạn đời... "
 
@@ -21309,7 +20788,6 @@ msgstr "_Cây gia đình "
 
 #: ../gramps/gui/grampsgui.py:57
 #, fuzzy
-#| msgid "Searching..."
 msgid "_FamilySearch Sign in..."
 msgstr "Đang tìm... "
 
@@ -21760,7 +21238,6 @@ msgstr "%(key)s:\t%(value)s"
 #: ../gramps/gui/views/treemodels/peoplemodel.py:92
 #: ../gramps/plugins/webreport/person.py:587
 #, fuzzy
-#| msgid "Mother"
 msgid "other"
 msgstr "Mẹ "
 
@@ -21875,7 +21352,6 @@ msgstr "Chọn một người khác "
 
 #: ../gramps/gui/plug/_guioptions.py:697
 #, fuzzy
-#| msgid "Bookmarked people"
 msgid "Active, bookmarked or home people"
 msgstr "Người được đánh dấu "
 
@@ -21889,7 +21365,6 @@ msgstr "Chọn một gia đình khác "
 
 #: ../gramps/gui/plug/_guioptions.py:855
 #, fuzzy
-#| msgid "Bookmarked families"
 msgid "Active or bookmarked families"
 msgstr "Gia đình đánh dấu "
 
@@ -21926,13 +21401,11 @@ msgstr "Bộ sửa kiểu loại "
 
 #: ../gramps/gui/plug/_windows.py:236
 #, fuzzy
-#| msgid "Every object"
 msgid "Project"
 msgstr "Từng đối tượng "
 
 #: ../gramps/gui/plug/_windows.py:240
 #, fuzzy
-#| msgid "Audio"
 msgid "Audience"
 msgstr "Âm thanh "
 
@@ -21942,13 +21415,11 @@ msgstr "Phiên bản "
 
 #: ../gramps/gui/plug/_windows.py:247
 #, fuzzy
-#| msgid "Data version"
 msgid "Installed version"
 msgstr "Phiên bản CSDL"
 
 #: ../gramps/gui/plug/_windows.py:265 ../gramps/gui/plug/_windows.py:266
 #, fuzzy
-#| msgid "Unstable"
 msgid "Install"
 msgstr "Không ổn định "
 
@@ -21962,13 +21433,11 @@ msgstr ""
 
 #: ../gramps/gui/plug/_windows.py:281
 #, fuzzy
-#| msgid "Updated"
 msgid "Update"
 msgstr "Được cập nhật"
 
 #: ../gramps/gui/plug/_windows.py:308 ../gramps/gui/plug/_windows.py:319
 #, fuzzy
-#| msgid "Deletion failed"
 msgid "Module installation failed"
 msgstr "Xóa thất bại "
 
@@ -21978,37 +21447,31 @@ msgstr ""
 
 #: ../gramps/gui/plug/_windows.py:350
 #, fuzzy
-#| msgid "Retirement"
 msgid "Requirements"
 msgstr "Nghỉ hưu "
 
 #: ../gramps/gui/plug/_windows.py:386
 #, fuzzy
-#| msgid "Addon Name"
 msgid "Addon Manager"
 msgstr "Tên addon "
 
 #: ../gramps/gui/plug/_windows.py:425
 #, fuzzy
-#| msgid "Filter"
 msgid "Filters"
 msgstr "Bộ lọc "
 
 #: ../gramps/gui/plug/_windows.py:431
 #, fuzzy
-#| msgid "Addon Name"
 msgid "All addons"
 msgstr "Tên addon "
 
 #: ../gramps/gui/plug/_windows.py:432 ../gramps/gui/plug/_windows.py:655
 #, fuzzy
-#| msgid "Unstable"
 msgid "Not installed"
 msgstr "Không ổn định "
 
 #: ../gramps/gui/plug/_windows.py:433 ../gramps/gui/plug/_windows.py:658
 #, fuzzy
-#| msgid "Unstable"
 msgid "Installed"
 msgstr "Không ổn định "
 
@@ -22021,19 +21484,16 @@ msgstr "Được cập nhật"
 
 #: ../gramps/gui/plug/_windows.py:446
 #, fuzzy
-#| msgid "All files"
 msgid "All types"
 msgstr "Mọi tập tin "
 
 #: ../gramps/gui/plug/_windows.py:454
 #, fuzzy
-#| msgid "Audio"
 msgid "All audiences"
 msgstr "Âm thanh "
 
 #: ../gramps/gui/plug/_windows.py:461
 #, fuzzy
-#| msgid " state"
 msgid "All statuses"
 msgstr "tiểu bang "
 
@@ -22044,19 +21504,16 @@ msgstr "Khôi phục một gramplet về mặc định? "
 
 #: ../gramps/gui/plug/_windows.py:483
 #, fuzzy
-#| msgid "Setting"
 msgid "Settings"
 msgstr "Thiết đặt"
 
 #: ../gramps/gui/plug/_windows.py:486
 #, fuzzy
-#| msgid "Every object"
 msgid "Projects"
 msgstr "Từng đối tượng "
 
 #: ../gramps/gui/plug/_windows.py:532 ../gramps/gui/plug/_windows.py:666
 #, fuzzy
-#| msgid "Every object"
 msgid "All projects"
 msgstr "Từng đối tượng "
 
@@ -22066,7 +21523,6 @@ msgstr "Đang tải... "
 
 #: ../gramps/gui/plug/_windows.py:578
 #, fuzzy
-#| msgid "Operation failed"
 msgid "Addon Registration Failed"
 msgstr "Hoạt động thất bại "
 
@@ -22083,7 +21539,6 @@ msgstr ""
 
 #: ../gramps/gui/plug/_windows.py:612
 #, fuzzy
-#| msgid "No matches found"
 msgid "No matching addons found."
 msgstr "Không thấy khớp "
 
@@ -22093,19 +21548,16 @@ msgstr ""
 
 #: ../gramps/gui/plug/_windows.py:728
 #, fuzzy
-#| msgid "Remove the selected person"
 msgid "Remove the selected project"
 msgstr "Xóa người được chọn"
 
 #: ../gramps/gui/plug/_windows.py:730
 #, fuzzy
-#| msgid "Move the child up in the children list"
 msgid "Move project upwards in the list"
 msgstr "Chuyển con lên trên danh sách con "
 
 #: ../gramps/gui/plug/_windows.py:732
 #, fuzzy
-#| msgid "Move the child down in the children list"
 msgid "Move project downwards in the list"
 msgstr "Chuyển con xuống danh sách con "
 
@@ -22172,19 +21624,16 @@ msgstr "Kiểm tra xem có trình phụ cập nhật không "
 
 #: ../gramps/gui/plug/_windows.py:852
 #, fuzzy
-#| msgid "New Person"
 msgid "New Project"
 msgstr "Người mới "
 
 #: ../gramps/gui/plug/_windows.py:854
 #, fuzzy
-#| msgid "Edit Person"
 msgid "Edit Project"
 msgstr "Sửa người "
 
 #: ../gramps/gui/plug/_windows.py:862
 #, fuzzy
-#| msgid "Preferred name"
 msgid "Project name"
 msgstr "Tên ưa thích "
 
@@ -22394,8 +21843,6 @@ msgstr[0] "{number_of} trình phụ được cài."
 
 #: ../gramps/gui/plug/_windows.py:2293
 #, fuzzy
-#| msgid ""
-#| "If you have installed a 'Gramps View', you will need to restart Gramps."
 msgid "If you have installed a 'View', you will need to restart Gramps."
 msgstr ""
 "Nếu bạn cài một trình 'Hiển thị Gramps', thì cần khởi động lại chương trình "
@@ -22445,8 +21892,6 @@ msgstr ""
 #: ../gramps/gui/plug/export/_exportassistant.py:466
 #: ../gramps/gui/plug/export/_exportassistant.py:490
 #, fuzzy
-#| msgid ""
-#| "Press Apply to proceed, Cancel to abort, or Back to revisit your options."
 msgid ""
 "Press Cancel to abort, Back to revisit your options, or Apply to proceed"
 msgstr ""
@@ -22455,15 +21900,6 @@ msgstr ""
 
 #: ../gramps/gui/plug/export/_exportassistant.py:480
 #, fuzzy, python-format
-#| msgid ""
-#| "The data will be saved as follows:\n"
-#| "\n"
-#| "Format:\t%(format)s\n"
-#| "Name:\t%(name)s\n"
-#| "Folder:\t%(folder)s\n"
-#| "\n"
-#| "Press Apply to proceed, Go Back to revisit your options, or Cancel to "
-#| "abort"
 msgid ""
 "The data will be saved as follows:\n"
 "\n"
@@ -22482,17 +21918,12 @@ msgstr ""
 
 #: ../gramps/gui/plug/export/_exportassistant.py:484
 #, fuzzy
-#| msgid "=format"
 msgctxt "name"
 msgid "format"
 msgstr "=format"
 
 #: ../gramps/gui/plug/export/_exportassistant.py:497
 #, fuzzy
-#| msgid ""
-#| "The selected file and folder to save to cannot be created or found.\n"
-#| "\n"
-#| "Press Back to return and select a valid filename."
 msgid ""
 "The selected file and folder to save cannot be created or found.\n"
 "\n"
@@ -23259,9 +22690,6 @@ msgstr "Chọn_bộ_chọn_ghi_chú "
 
 #: ../gramps/gui/spell.py:65
 #, fuzzy
-#| msgid ""
-#| "You have no installed dictionaries. Either install one or disable spell "
-#| "checking"
 msgid "You have no installed dictionaries."
 msgstr ""
 "Không có từ điển nào được cài. Bạn hoặc cài một từ điển hoặc vô hiệu chức "
@@ -23368,7 +22796,6 @@ msgstr "Không thể mở trình sửa chữa trích dẫn mới"
 
 #: ../gramps/gui/viewmanager.py:348
 #, fuzzy
-#| msgid "Family Colors"
 msgid "FamilySearch tools"
 msgstr "Màu gia đình"
 
@@ -23386,13 +22813,11 @@ msgstr ""
 
 #: ../gramps/gui/viewmanager.py:638
 #, fuzzy
-#| msgid "Use complete sentences"
 msgid "User consent declined"
 msgstr "Dùng câu hoàn chỉnh "
 
 #: ../gramps/gui/viewmanager.py:646
 #, fuzzy
-#| msgid "Configuration error:"
 msgid "Authorization error"
 msgstr "Lỗi đặt cấu hình: "
 
@@ -23456,7 +22881,6 @@ msgstr "Xin chạy công cụ Kiểm tra và Sửa chữa CSDL "
 
 #: ../gramps/gui/viewmanager.py:1522 ../gramps/gui/viewmanager.py:2140
 #, fuzzy
-#| msgid "Please, correct this before linking"
 msgid "Please wait for backup to complete."
 msgstr "Vui lòng chỉnh sửa chỗ này trước khi nối"
 
@@ -24156,13 +23580,11 @@ msgstr "'%s' là giá trị ngày tháng không đúng "
 
 #: ../gramps/plugins/cite/cite.gpr.py:34
 #, fuzzy
-#| msgid "Legal"
 msgid "Legacy"
 msgstr "Pháp lý"
 
 #: ../gramps/plugins/cite/cite.gpr.py:35
 #, fuzzy
-#| msgid "Publication Information"
 msgid "Legacy citation formatter"
 msgstr "Thông tin ấn hành"
 
@@ -24297,7 +23719,6 @@ msgstr "Đóng cửa sổ xem trước bản in "
 
 #: ../gramps/plugins/docgen/gtkprint.glade:39
 #, fuzzy
-#| msgid "_Print..."
 msgid "_Print"
 msgstr "_In... "
 
@@ -24597,19 +24018,16 @@ msgstr "Có bỏ các khoảng trống dành cho những người không biết 
 
 #: ../gramps/plugins/drawreport/ancestortree.py:876
 #, fuzzy
-#| msgid "Show dates"
 msgid "Show Index"
 msgstr "Hiển thị ngày "
 
 #: ../gramps/plugins/drawreport/ancestortree.py:877
 #, fuzzy
-#| msgid "Display Tip of the Day"
 msgid "Display index of each person"
 msgstr "Hiển thị lời nhắc của ngày "
 
 #: ../gramps/plugins/drawreport/ancestortree.py:881
 #, fuzzy
-#| msgid "Starting"
 msgid "Start Index"
 msgstr "Bắt đầu "
 
@@ -24843,9 +24261,6 @@ msgstr ""
 #: ../gramps/plugins/drawreport/ancestortree.py:1019
 #: ../gramps/plugins/drawreport/descendtree.py:1746
 #, fuzzy
-#| msgid ""
-#| "i.e.\n"
-#| "United States of America/U.S.A"
 msgid ""
 "i.e.\n"
 "United States of America/U.S.A."
@@ -25007,9 +24422,6 @@ msgstr[0] "{person}, {age}"
 
 #: ../gramps/plugins/drawreport/calendarreport.py:518
 #, fuzzy, python-format
-#| msgid ""
-#| "%(spouse)s and\n"
-#| " %(person)s, wedding"
 msgid ""
 "%(wife)s and\n"
 " %(person)s, wedding"
@@ -25019,12 +24431,6 @@ msgstr ""
 
 #: ../gramps/plugins/drawreport/calendarreport.py:531
 #, fuzzy, python-brace-format
-#| msgid ""
-#| "{spouse} and\n"
-#| " {person}, {nyears}"
-#| msgid_plural ""
-#| "{spouse} and\n"
-#| " {person}, {nyears}"
 msgid ""
 "{wife} and\n"
 " {person}, {nyears}"
@@ -25544,7 +24950,6 @@ msgstr "một phần tư hình tròn "
 
 #: ../gramps/plugins/drawreport/fanchart.py:811
 #, fuzzy
-#| msgid "The form of the graph: full circle, half circle, or quarter circle."
 msgid ""
 "The form of the graph: full circle, half circle, half circle with overhang "
 "or quarter circle."
@@ -25594,7 +24999,6 @@ msgstr ""
 
 #: ../gramps/plugins/drawreport/fanchart.py:846
 #, fuzzy
-#| msgid "Flip name on the left of the fan"
 msgid "Flip names that are on the bottom half of the fan"
 msgstr "Lật tên ở bên trái hình quạt "
 
@@ -25604,7 +25008,6 @@ msgstr ""
 
 #: ../gramps/plugins/drawreport/fanchart.py:853
 #, fuzzy
-#| msgid "The title of the calendar"
 msgid "Exclude the title of the chart"
 msgstr "Tựa của lịch "
 
@@ -25623,8 +25026,6 @@ msgstr "Đếm các mục "
 
 #: ../gramps/plugins/drawreport/statisticschart.py:333
 #, fuzzy
-#| msgctxt "Filtering_on"
-#| msgid "all"
 msgid "All"
 msgstr "tất cả"
 
@@ -26280,11 +25681,6 @@ msgstr "Nhập ngày tháng, nhấp vào nút Run "
 
 #: ../gramps/plugins/gramplet/ageondategramplet.py:65
 #, fuzzy
-#| msgid ""
-#| "Enter a valid date (like YYYY-MM-DD) in the entry below and click Run. "
-#| "This will compute the ages for everyone in your Family Tree on that date. "
-#| "You can then sort by the age column, and double-click the row to view or "
-#| "edit."
 msgid ""
 "Enter a valid date (like YYYY-MM-DD) in the entry text box and click Run. "
 "This will compute the ages for everyone in your Family Tree on that date. "
@@ -26393,7 +25789,6 @@ msgstr "Khóa "
 
 #: ../gramps/plugins/gramplet/backlinks.py:237
 #, fuzzy, python-format
-#| msgid "_Make Active Media"
 msgid "_Make Active %s"
 msgstr "_Kích hoạt đa phương tiện"
 
@@ -26713,52 +26108,44 @@ msgstr ""
 #: ../gramps/plugins/gramplet/gramplet.gpr.py:98
 #: ../gramps/plugins/gramplet/gramplet.gpr.py:105
 #, fuzzy
-#| msgid "Web Calendar"
 msgid "Person's birth Calendar"
 msgstr "Lịch web "
 
 #: ../gramps/plugins/gramplet/gramplet.gpr.py:99
 #, fuzzy
-#| msgid "Gramplet showing the notes for a person"
 msgid "Gramplet showing the birth for a person on the calendar"
 msgstr "Gramplet hiển thị ghi chú cá nhân "
 
 #: ../gramps/plugins/gramplet/gramplet.gpr.py:113
 #: ../gramps/plugins/gramplet/gramplet.gpr.py:120
 #, fuzzy
-#| msgid "%(person)s, birth"
 msgid "Person's death Calendar"
 msgstr "%(person)s, sinh"
 
 #: ../gramps/plugins/gramplet/gramplet.gpr.py:114
 #, fuzzy
-#| msgid "Gramplet showing the events for a person"
 msgid "Gramplet showing the death for a person on the calendar"
 msgstr "Gramplet hiển thị sự kiện cá nhân "
 
 #: ../gramps/plugins/gramplet/gramplet.gpr.py:128
 #: ../gramps/plugins/gramplet/gramplet.gpr.py:135
 #, fuzzy
-#| msgid "My Family Calendar"
 msgid "Family Calendar"
 msgstr "Lịch của gia đình tôi "
 
 #: ../gramps/plugins/gramplet/gramplet.gpr.py:129
 #, fuzzy
-#| msgid "Gramplet showing the sources for a family"
 msgid "Gramplet showing the marriage for a family on the calendar"
 msgstr "Gramplet hiển thị nguồn gia đình "
 
 #: ../gramps/plugins/gramplet/gramplet.gpr.py:143
 #: ../gramps/plugins/gramplet/gramplet.gpr.py:150
 #, fuzzy
-#| msgid "vCalendar"
 msgid "Event Calendar"
 msgstr "vCalendar"
 
 #: ../gramps/plugins/gramplet/gramplet.gpr.py:144
 #, fuzzy
-#| msgid "Gramplet showing the notes for an event"
 msgid "Gramplet showing the date for an event on the calendar"
 msgstr "Gramplet hiển thị ghi chú sự kiện "
 
@@ -27800,7 +27187,6 @@ msgstr "Số người "
 #: ../gramps/plugins/webreport/statistics.py:134
 #: ../gramps/plugins/webreport/statistics.py:244
 #, fuzzy
-#| msgid "Individuals with unknown gender"
 msgid "Individuals with other gender"
 msgstr "Người không biết giới tính "
 
@@ -27929,7 +27315,6 @@ msgstr "Unattached"
 
 #: ../gramps/plugins/gramplet/topsurnamesgramplet.py:46
 #, fuzzy
-#| msgid "Number of ranks to display"
 msgid "Number of Surnames to display"
 msgstr "Số thứ bậc hiển thị "
 
@@ -27997,13 +27382,6 @@ msgstr "Bắt đầu"
 
 #: ../gramps/plugins/gramplet/welcomegramplet.py:158
 #, fuzzy
-#| msgid ""
-#| "The first thing you must do is to create a new Family Tree. To create a "
-#| "new Family Tree (sometimes called 'database') select \"Family Trees\" "
-#| "from the menu, pick \"Manage Family Trees\", press \"New\" and name your "
-#| "Family Tree. For more details, please read the information at the links "
-#| "above\n"
-#| "\n"
 msgid ""
 "The first time Gramps is started all of the Views are blank. There are very "
 "few menu options. A Family Tree is needed for any activity to happen.\n"
@@ -28028,7 +27406,6 @@ msgstr "Bắt đầu với Gia phả học và Gramps "
 
 #: ../gramps/plugins/gramplet/welcomegramplet.py:174
 #, fuzzy
-#| msgid "Every family"
 msgid "Enter your first Family"
 msgstr "Mỗi gia đình "
 
@@ -28061,13 +27438,11 @@ msgstr ""
 
 #: ../gramps/plugins/gramplet/welcomegramplet.py:202
 #, fuzzy
-#| msgid "Open an existing database"
 msgid "Entering and editing data (brief)"
 msgstr "Mở một CSDL đang có "
 
 #: ../gramps/plugins/gramplet/welcomegramplet.py:208
 #, fuzzy
-#| msgid "Import Family Tree"
 msgid "Importing a Family Tree"
 msgstr "Nhập Cây gia đình"
 
@@ -28083,8 +27458,6 @@ msgstr ""
 
 #: ../gramps/plugins/gramplet/welcomegramplet.py:219
 #, fuzzy
-#| msgctxt "manual"
-#| msgid "Import_from_another_genealogy_program"
 msgid "Import from another genealogy program"
 msgstr "Nhập_từ_chương_trình_gia_phả_khác"
 
@@ -28115,14 +27488,12 @@ msgstr ""
 
 #: ../gramps/plugins/gramplet/welcomegramplet.py:241
 #, fuzzy
-#| msgid "Gramps View"
 msgid "Gramps View Categories"
 msgstr "Xem Gramps "
 
 #: ../gramps/plugins/gramplet/welcomegramplet.py:245
 #: ../gramps/plugins/gramplet/welcomegramplet.py:254
 #, fuzzy
-#| msgid "Add a gramplet"
 msgid "Addons and \"Gramplets\""
 msgstr "Thêm Gramplet "
 
@@ -28136,7 +27507,6 @@ msgstr ""
 
 #: ../gramps/plugins/gramplet/welcomegramplet.py:256
 #, fuzzy
-#| msgid "Entire Database"
 msgid "Example Database"
 msgstr "Toàn bộ CSDL "
 
@@ -28556,7 +27926,6 @@ msgstr "Màu dùng hiển thị nữ."
 #: ../gramps/plugins/graph/gvhourglass.py:536
 #: ../gramps/plugins/graph/gvrelgraph.py:1092
 #, fuzzy
-#| msgid "The color to use to display women."
 msgid "The color to use to display people who are neither men nor women."
 msgstr "Màu dùng hiển thị nữ."
 
@@ -28708,13 +28077,11 @@ msgstr "Báo cáo Ahnentafel"
 
 #: ../gramps/plugins/graph/gvhourglass.py:560
 #, fuzzy
-#| msgid "Sosa-Stradonitz number"
 msgid "Show Sosa / Sosa-Stradonitz / Ahnentafel number."
 msgstr "Số Sosa-Stradonitz"
 
 #: ../gramps/plugins/graph/gvhourglass.py:564
 #, fuzzy
-#| msgid "Show all events"
 msgid "Show symbols for events"
 msgstr "Hiển thị tât cả sự kiện "
 
@@ -28786,13 +28153,11 @@ msgstr "Có đưa ngày tháng và địa điểm vào không"
 
 #: ../gramps/plugins/graph/gvrelgraph.py:1006
 #, fuzzy
-#| msgid "_Identify invalid dates"
 msgid "Only valid dates"
 msgstr "_Nhận biết ngày không đúng"
 
 #: ../gramps/plugins/graph/gvrelgraph.py:1007
 #, fuzzy
-#| msgid "_Identify invalid dates"
 msgid "Only show valid dates."
 msgstr "_Nhận biết ngày không đúng"
 
@@ -28885,19 +28250,16 @@ msgstr "Gia đình sẽ hiện hình bầu dục, liên kết với cha mẹ và
 
 #: ../gramps/plugins/graph/gvrelgraph.py:1118
 #, fuzzy
-#| msgid "Event groups"
 msgid "Parent grouping"
 msgstr "Nhóm sự kiện "
 
 #: ../gramps/plugins/graph/gvrelgraph.py:1120
 #, fuzzy
-#| msgid "Parent Notes"
 msgid "Parents together"
 msgstr "Ghi chú của cha mẹ "
 
 #: ../gramps/plugins/graph/gvrelgraph.py:1121
 #, fuzzy
-#| msgid "Parent Notes"
 msgid "Parents offset"
 msgstr "Ghi chú của cha mẹ "
 
@@ -28925,9 +28287,6 @@ msgstr "Gói Gramps (XML khả chuyển) "
 
 #: ../gramps/plugins/importer/import.gpr.py:95
 #, fuzzy
-#| msgid ""
-#| "Import data from a Gramps package (an archived XML Family Tree together "
-#| "with the media object files.)"
 msgid ""
 "Import data from a Gramps package (an archived XML Family Tree together with "
 "the media object files)."
@@ -29009,25 +28368,21 @@ msgstr "gọi "
 
 #: ../gramps/plugins/importer/importcsv.py:223
 #, fuzzy
-#| msgid "nickname"
 msgid "nick"
 msgstr "tên tục "
 
 #: ../gramps/plugins/importer/importcsv.py:225
 #, fuzzy
-#| msgid "_Nick:"
 msgid "Nick"
 msgstr "_Tục "
 
 #: ../gramps/plugins/importer/importcsv.py:227
 #, fuzzy
-#| msgid "nickname"
 msgid "nick_name"
 msgstr "tên tục "
 
 #: ../gramps/plugins/importer/importcsv.py:229
 #, fuzzy
-#| msgid "Tag"
 msgid "tag"
 msgstr "Thẻ "
 
@@ -29343,7 +28698,6 @@ msgstr "ANSEL"
 
 #: ../gramps/plugins/importer/importgedcom.glade:18
 #, fuzzy
-#| msgid "ANSI (iso-8859-1)"
 msgid "ANSI (ISO-8859-1)"
 msgstr "ANSI (iso-8859-1)"
 
@@ -29795,9 +29149,6 @@ msgstr ""
 #: ../gramps/plugins/importer/importprogen.glade:1471
 #: ../gramps/plugins/importer/importprogen.glade:1511
 #, fuzzy
-#| msgid ""
-#| "Use death information\n"
-#| "as death cause event."
 msgid ""
 "Use death information\n"
 "as cause of death event."
@@ -29869,13 +29220,11 @@ msgstr "Nhập vCard "
 
 #: ../gramps/plugins/importer/importvcard.py:273
 #, fuzzy
-#| msgid "VCARD import report: No errors detected"
 msgid "vCard import report: No errors detected"
 msgstr "Nhập báo cáo VCARD: không phát hiện lỗi"
 
 #: ../gramps/plugins/importer/importvcard.py:276
 #, fuzzy, python-format
-#| msgid "VCARD import report: %s errors detected\n"
 msgid "vCard import report: %s errors detected\n"
 msgstr "Báo cáo nhập VCARD: phát hiện %s lỗi\n"
 
@@ -29886,9 +29235,6 @@ msgstr "Token >%(token)s< không biết. dòng bỏ qua: %(line)s"
 
 #: ../gramps/plugins/importer/importvcard.py:358
 #, fuzzy
-#| msgid ""
-#| "BEGIN property not properly closed by END property, Gramps can't cope "
-#| "with nested VCards."
 msgid ""
 "BEGIN property not properly closed by END property, Gramps can't cope with "
 "nested vCards."
@@ -29898,15 +29244,11 @@ msgstr ""
 
 #: ../gramps/plugins/importer/importvcard.py:372
 #, fuzzy, python-format
-#| msgid "Import of VCards version %s is not supported by Gramps."
 msgid "Import of vCards version %s is not supported by Gramps."
 msgstr "Nhập VCard phiên bản %s hông được Gramps hỗ trợ. "
 
 #: ../gramps/plugins/importer/importvcard.py:395
 #, fuzzy
-#| msgid ""
-#| "VCard is malformed missing the compulsory N property, so there is no "
-#| "name; skip it."
 msgid ""
 "The vCard is malformed. It is missing the compulsory N property, so there is "
 "no name; skip it."
@@ -29914,9 +29256,6 @@ msgstr "VCard tạo dạng sai thiếu tính N bắt buột, nên không có tê
 
 #: ../gramps/plugins/importer/importvcard.py:404
 #, fuzzy
-#| msgid ""
-#| "VCard is malformed missing the compulsory FN property, get name from N "
-#| "alone."
 msgid ""
 "The vCard is malformed. It is missing the compulsory FN property, get name "
 "from N alone."
@@ -29925,7 +29264,6 @@ msgstr ""
 
 #: ../gramps/plugins/importer/importvcard.py:412
 #, fuzzy
-#| msgid "VCard is malformed wrong number of name components."
 msgid "The vCard is malformed. Wrong number of name components."
 msgstr "VCard tạo dạng sai, số sai cho thành phần tên."
 
@@ -29968,7 +29306,6 @@ msgstr "Tập tin có thể hư hay CSDL Gramps không hợp lệ. "
 
 #: ../gramps/plugins/importer/importxml.py:332
 #, fuzzy, python-brace-format
-#| msgid "  %(id)s - %(text)s with %(id2)s\n"
 msgid "  {id1} - {text} with {id2}"
 msgstr "  %(id)s - %(text)s với %(id2)s\n"
 
@@ -29979,20 +29316,11 @@ msgstr ""
 
 #: ../gramps/plugins/importer/importxml.py:360
 #, fuzzy
-#| msgid "Number of new objects imported:\n"
 msgid "Number of new objects imported:"
 msgstr "Số đối tượng đa phương tiện nhập:\n"
 
 #: ../gramps/plugins/importer/importxml.py:375
 #, fuzzy, python-format
-#| msgid ""
-#| "\n"
-#| " The imported file was not self-contained.\n"
-#| "To correct for that, %(new)d objects were created and\n"
-#| "their typifying attribute was set to 'Unknown'.\n"
-#| "The breakdown per category is depicted by the\n"
-#| "number in parentheses. Where possible these\n"
-#| "'Unkown' objects are referenced by note %(unknown)s.\n"
 msgid ""
 "\n"
 "The imported file was not self-contained.\n"
@@ -30012,12 +29340,6 @@ msgstr ""
 
 #: ../gramps/plugins/importer/importxml.py:387
 #, fuzzy
-#| msgid ""
-#| "\n"
-#| "Media objects with relative paths have been\n"
-#| "imported. These paths are considered relative to\n"
-#| "the media directory you can set in the preferences,\n"
-#| "or, if not set, relative to the user's directory.\n"
 msgid ""
 "\n"
 "Media objects with relative paths have been\n"
@@ -30033,10 +29355,6 @@ msgstr ""
 
 #: ../gramps/plugins/importer/importxml.py:399
 #, fuzzy
-#| msgid ""
-#| "\n"
-#| "\n"
-#| "Objects that are candidates to be merged:\n"
 msgid ""
 "\n"
 "Objects that are candidates to be merged:"
@@ -30718,31 +30036,26 @@ msgstr "%(date)s %(time)s"
 
 #: ../gramps/plugins/lib/libmetadata.py:122
 #, fuzzy
-#| msgid "Description: "
 msgid "Descriptive Tags"
 msgstr "Mô tả:"
 
 #: ../gramps/plugins/lib/libmetadata.py:123
 #, fuzzy
-#| msgid "Styled Text Tags"
 msgid "Date and Time Tags"
 msgstr "Thẻ định dạng văn bản theo khuôn mẫu"
 
 #: ../gramps/plugins/lib/libmetadata.py:124
 #, fuzzy
-#| msgid "People"
 msgid "People Tags"
 msgstr "Người "
 
 #: ../gramps/plugins/lib/libmetadata.py:125
 #, fuzzy
-#| msgid "Events"
 msgid "Event Tags"
 msgstr "Sự kiện"
 
 #: ../gramps/plugins/lib/libmetadata.py:126
 #, fuzzy
-#| msgid "Images"
 msgid "Image Tags"
 msgstr "Hình ảnh "
 
@@ -30753,37 +30066,31 @@ msgstr "Mẫu giấy "
 
 #: ../gramps/plugins/lib/libmetadata.py:128
 #, fuzzy
-#| msgid "Locations"
 msgid "Location Tags"
 msgstr "Địa điểm"
 
 #: ../gramps/plugins/lib/libmetadata.py:129
 #, fuzzy
-#| msgid "Advanced"
 msgid "Advanced Tags"
 msgstr "Nâng cao "
 
 #: ../gramps/plugins/lib/libmetadata.py:130
 #, fuzzy
-#| msgid "Edit Tags"
 msgid "Rights Tags"
 msgstr "Sửa thẻ "
 
 #: ../gramps/plugins/lib/libmetadata.py:131
 #, fuzzy
-#| msgid "New Tag"
 msgid "Keyword Tags"
 msgstr "Thẻ mới "
 
 #: ../gramps/plugins/lib/libmetadata.py:230
 #, fuzzy
-#| msgid "Namesake"
 msgid "Namespace"
 msgstr "Trùng tên"
 
 #: ../gramps/plugins/lib/libmetadata.py:231
 #, fuzzy
-#| msgid "label"
 msgid "Label"
 msgstr "nhãn"
 
@@ -34791,7 +34098,6 @@ msgstr[0] ""
 
 #: ../gramps/plugins/lib/maps/geography.py:1157
 #, fuzzy
-#| msgid "You have at least two places with the same title."
 msgid "You have more than 5 places in this kml file."
 msgstr "Bạn có ít nhất hai địa điểm có cùng tên gọi. "
 
@@ -34830,10 +34136,6 @@ msgstr "Lưu tile ở đâu khi không trực tuyến. "
 
 #: ../gramps/plugins/lib/maps/geography.py:1433
 #, fuzzy
-#| msgid ""
-#| "If you have no more space in your file system. You can remove all tiles "
-#| "placed in the above path.\n"
-#| "Be careful! If you have no internet, you'll get no map."
 msgid ""
 "If you have no more space in your file system, you can remove all tiles "
 "placed in the above path.\n"
@@ -34888,7 +34190,6 @@ msgstr "Chọn lớp ở thư mục bộ đệm cho trạng thái ngoại tuyế
 
 #: ../gramps/plugins/lib/maps/osmgps.py:142
 #, fuzzy, python-format
-#| msgid "Can't create tiles cache directory %s"
 msgid "Can't create tile cache directory %s"
 msgstr "Không thể tạo tu mục nhớ tạm tile %s "
 
@@ -35270,8 +34571,6 @@ msgstr "nữ "
 
 #: ../gramps/plugins/quickview/filterbyname.py:61
 #, fuzzy
-#| msgctxt "Filtering_on"
-#| msgid "people with unknown gender"
 msgctxt "Filtering_on"
 msgid "people with other gender"
 msgstr "người không biết giới tính "
@@ -35416,9 +34715,6 @@ msgstr "Tuyến tính cha cho %s "
 
 #: ../gramps/plugins/quickview/lineage.py:56
 #, fuzzy
-#| msgid ""
-#| "This report shows the father lineage, also called patronymic lineage or Y-"
-#| "line. People in this lineage all share the same Y-chromosome."
 msgid ""
 "This report shows the father lineage, also called the patrilineal lineage or "
 "Y-line. People in this lineage all share the same Y-chromosomes."
@@ -35447,10 +34743,6 @@ msgstr "Mẫu tuyến cho %s "
 
 #: ../gramps/plugins/quickview/lineage.py:90
 #, fuzzy
-#| msgid ""
-#| "This report shows the mother lineage, also called matronymic lineage "
-#| "mtDNA lineage. People in this lineage all share the same Mitochondrial "
-#| "DNA (mtDNA)."
 msgid ""
 "This report shows the mother lineage, also called the matrilineal lineage "
 "mtDNA lineage. People in this lineage all share the same Mitochondrial DNA "
@@ -35782,7 +35074,6 @@ msgstr "Tính quan hệ Đức "
 
 #: ../gramps/plugins/rel/relplugins.gpr.py:132
 #, fuzzy
-#| msgid "Russian Relationship Calculator"
 msgid "Austrian Relationship Calculator"
 msgstr "Tính quan hệ Nga "
 
@@ -35800,7 +35091,6 @@ msgstr "Tính quan hệ Pháp "
 
 #: ../gramps/plugins/rel/relplugins.gpr.py:240
 #, fuzzy
-#| msgid "Relationship Calculator"
 msgid "Hebrew Relationship Calculator"
 msgstr "Tính toán mối quan hệ "
 
@@ -35854,13 +35144,11 @@ msgstr "Tính quan hệ Thuỵ Điển "
 
 #: ../gramps/plugins/rel/relplugins.gpr.py:557
 #, fuzzy
-#| msgid "Danish Relationship Calculator"
 msgid "Turkish Relationship Calculator"
 msgstr "Tính quan hệ Đan Mạch"
 
 #: ../gramps/plugins/rel/relplugins.gpr.py:558
 #, fuzzy
-#| msgid "Calculates relationships between people"
 msgid "Calculates relationship between people"
 msgstr "Tính quan hệ giữa hai người "
 
@@ -35876,7 +35164,6 @@ msgstr "Nhấp để chọn kiểu trình bày"
 #: ../gramps/plugins/sidebar/favoritessidebar.py:81
 #: ../gramps/plugins/sidebar/favoritessidebar.py:219
 #, fuzzy
-#| msgid "Check your installation."
 msgid "Choose your favorite views"
 msgstr "Kiểm tra cài đặt. "
 
@@ -35889,13 +35176,11 @@ msgstr "_Trợ giúp "
 
 #: ../gramps/plugins/sidebar/favoritessidebar.py:86
 #, fuzzy
-#| msgid "_Select All"
 msgid "Select All"
 msgstr "_Chọn tất cả "
 
 #: ../gramps/plugins/sidebar/favoritessidebar.py:87
 #, fuzzy
-#| msgid "Clear _All"
 msgid "Clear All"
 msgstr "Xóa_hết "
 
@@ -35941,13 +35226,11 @@ msgstr "Mở rộng "
 
 #: ../gramps/plugins/sidebar/sidebar.gpr.py:82
 #, fuzzy
-#| msgid "Category Sidebar"
 msgid "Favorites Sidebar"
 msgstr "Thanh biên trường hợp "
 
 #: ../gramps/plugins/sidebar/sidebar.gpr.py:83
 #, fuzzy
-#| msgid "Selection of views from lists with expanders"
 msgid "Selection of views from a views selector"
 msgstr "Chọn hiển thị từ danh sách mở rộng"
 
@@ -36239,7 +35522,6 @@ msgstr ""
 
 #: ../gramps/plugins/textreport/descendreport.py:600
 #, fuzzy
-#| msgid "Whether to show divorce information in the report."
 msgid "Whether to show gender symbol in front of name in the report."
 msgstr "Có hiện thông tin li dị trong báo cáo không. "
 
@@ -36261,13 +35543,11 @@ msgstr "Có hiện thông tin li dị trong báo cáo không. "
 
 #: ../gramps/plugins/textreport/descendreport.py:612
 #, fuzzy
-#| msgid "Show divorce info"
 msgid "Show birth and death info"
 msgstr "Hiện thông tin ly dị "
 
 #: ../gramps/plugins/textreport/descendreport.py:614
 #, fuzzy
-#| msgid "Whether to show divorce information in the report."
 msgid "Whether to show birth and death information in the report."
 msgstr "Có hiện thông tin li dị trong báo cáo không. "
 
@@ -36717,7 +35997,6 @@ msgstr "Kiểu dùng cho tiêu đề phụ. "
 
 #: ../gramps/plugins/textreport/familygroup.py:414
 #, fuzzy, python-format
-#| msgid "Relationship:"
 msgid "Relationship: %s"
 msgstr "Quan hệ: "
 
@@ -36932,7 +36211,6 @@ msgstr "Đưa vào các thông số"
 
 #: ../gramps/plugins/textreport/indivcomplete.py:1190
 #, fuzzy
-#| msgid "Include addresses"
 msgid "Include Addresses"
 msgstr "Gồm các điạ chỉ "
 
@@ -36995,7 +36273,6 @@ msgstr "id Gramps "
 
 #: ../gramps/plugins/textreport/kinshipreport.py:385
 #, fuzzy
-#| msgid "Whether to include Gramps IDs"
 msgid "Whether to show Gramps ID"
 msgstr "Có đưa ID Gramps vào không "
 
@@ -37234,7 +36511,6 @@ msgstr "Nữ: %d "
 
 #: ../gramps/plugins/textreport/summary.py:198
 #, fuzzy, python-format
-#| msgid "Individuals with unknown gender: %d"
 msgid "Individuals with other gender: %d"
 msgstr "Cá nhân không rõ giới tính: %d "
 
@@ -37275,13 +36551,11 @@ msgstr "Số gia đình: %d "
 
 #: ../gramps/plugins/textreport/summary.py:246
 #, fuzzy
-#| msgid "Context Information"
 msgid "Event Information"
 msgstr "Thông tin ngữ cảnh "
 
 #: ../gramps/plugins/textreport/summary.py:251
 #, fuzzy, python-format
-#| msgid "Number of events"
 msgid "Number of events: %d"
 msgstr "Số sự kiện"
 
@@ -37292,43 +36566,36 @@ msgstr "Mẫu giấy "
 
 #: ../gramps/plugins/textreport/summary.py:265
 #, fuzzy, python-format
-#| msgid "Number of places"
 msgid "Number of places: %d"
 msgstr "Số địa điểm"
 
 #: ../gramps/plugins/textreport/summary.py:274
 #, fuzzy
-#| msgid "Shared Information"
 msgid "Source Information"
 msgstr "Thông tin chia xẻ"
 
 #: ../gramps/plugins/textreport/summary.py:279
 #, fuzzy, python-format
-#| msgid "Number of sources"
 msgid "Number of sources: %d"
 msgstr "Số nguồn"
 
 #: ../gramps/plugins/textreport/summary.py:288
 #, fuzzy
-#| msgid "Publication Information"
 msgid "Citation Information"
 msgstr "Thông tin ấn hành"
 
 #: ../gramps/plugins/textreport/summary.py:293
 #, fuzzy, python-format
-#| msgid "Number of citations"
 msgid "Number of citations: %d"
 msgstr "Số trích dẫn"
 
 #: ../gramps/plugins/textreport/summary.py:302
 #, fuzzy
-#| msgid "Relationship Information"
 msgid "Repository Information"
 msgstr "Thông tin quan hệ"
 
 #: ../gramps/plugins/textreport/summary.py:307
 #, fuzzy, python-format
-#| msgid "Number of repositories"
 msgid "Number of repositories: %d"
 msgstr "Số kho tư liệu (KTL)"
 
@@ -37344,13 +36611,11 @@ msgstr "Tổng số dung lượng đối tượng đa phương tiện: %s MB "
 
 #: ../gramps/plugins/textreport/summary.py:363
 #, fuzzy
-#| msgid "No Date Information"
 msgid "Note Information"
 msgstr "Không có thông tin ngày"
 
 #: ../gramps/plugins/textreport/summary.py:368
 #, fuzzy, python-format
-#| msgid "Number of notes"
 msgid "Number of notes: %d"
 msgstr "Số ghi chú"
 
@@ -37516,14 +36781,12 @@ msgstr "Hiện tình trạng của các liên kết này ở ghi chú"
 #: ../gramps/plugins/thumbnailer/thumb.gpr.py:34
 #: ../gramps/plugins/thumbnailer/thumb.gpr.py:35
 #, fuzzy
-#| msgid "Thumbnail"
 msgid "Gnome Thumbnailer"
 msgstr "Hình thu nhỏ"
 
 #: ../gramps/plugins/thumbnailer/thumb.gpr.py:48
 #: ../gramps/plugins/thumbnailer/thumb.gpr.py:49
 #, fuzzy
-#| msgid "Thumbnail"
 msgid "Image Thumbnailer"
 msgstr "Hình thu nhỏ"
 
@@ -37932,8 +37195,6 @@ msgstr[0] ""
 
 #: ../gramps/plugins/tool/check.py:2972
 #, fuzzy, python-brace-format
-#| msgid "Reference to {quantity} missing media object was kept\n"
-#| msgid_plural "References to {quantity} media objects were kept\n"
 msgid "Reference to {quantity} missing media object was kept\n"
 msgid_plural "References to {quantity} missing media objects were kept\n"
 msgstr[0] ""
@@ -38115,7 +37376,6 @@ msgstr "Đoán"
 
 #: ../gramps/plugins/tool/eventcmp.glade:37
 #, fuzzy
-#| msgid "Save As"
 msgid "Save _As"
 msgstr "Lưu là "
 
@@ -38940,9 +38200,6 @@ msgstr "Cho phép xếp lại ID. "
 
 #: ../gramps/plugins/tool/reorderids.glade:1402
 #, fuzzy
-#| msgid ""
-#| "List next ID available\n"
-#| "(maynot be continuous)."
 msgid "List next ID available (may not be continuous)."
 msgstr ""
 "Nêu ID tiếp theo hiện có\n"
@@ -38970,9 +38227,6 @@ msgstr "Thay đổi"
 
 #: ../gramps/plugins/tool/reorderids.glade:1451
 #, fuzzy
-#| msgid ""
-#| "Enable ID reordering\n"
-#| "with Start / Step sequence."
 msgid "Enable ID reordering with Start / Step sequence."
 msgstr ""
 "Cho phép sắp xếp lại ID\n"
@@ -39000,9 +38254,6 @@ msgstr "G"
 
 #: ../gramps/plugins/tool/reorderids.glade:1502
 #, fuzzy
-#| msgid ""
-#| "Keep IDs with alternate\n"
-#| "prefixes untouched."
 msgid "Keep IDs with alternate prefixes untouched."
 msgstr ""
 "Giữ ID cùng tiền tố\n"
@@ -39300,7 +38551,6 @@ msgstr "Sắp xếp lại ID Gramps theo qui luật mặc định của Gramps "
 #: ../gramps/plugins/tool/tools.gpr.py:442
 #: ../gramps/plugins/tool/tools.gpr.py:443
 #, fuzzy
-#| msgid "Sorts events"
 msgid "Sort events"
 msgstr "Sắp xếp sự kiện "
 
@@ -39575,19 +38825,16 @@ msgstr "Tuổi già nhưng chưa chết"
 
 #: ../gramps/plugins/tool/verify.py:2334
 #, fuzzy
-#| msgid "Birth equals death"
 msgid "Birth date equals death date"
 msgstr "Ngày sinh bằng ngày chết"
 
 #: ../gramps/plugins/tool/verify.py:2355
 #, fuzzy
-#| msgid "Birth equals marriage"
 msgid "Birth date equals marriage date"
 msgstr "Ngay sinh bằng ngày kết hôn"
 
 #: ../gramps/plugins/tool/verify.py:2376
 #, fuzzy
-#| msgid "Death equals marriage"
 msgid "Death date equals marriage date"
 msgstr "Chết bằng hôn nhân"
 
@@ -39597,19 +38844,16 @@ msgstr ""
 
 #: ../gramps/plugins/tool/verify.py:2462
 #, fuzzy
-#| msgid "Burial date"
 msgid "Burial too late"
 msgstr "Ngày an táng "
 
 #: ../gramps/plugins/tool/verify.py:2499
 #, fuzzy
-#| msgid "Whether to sort events into chronological order."
 msgid "Children are not in chronological order"
 msgstr "Có liệt kê sự kiện theo thời gian không. "
 
 #: ../gramps/plugins/tool/verify.py:2563
 #, fuzzy
-#| msgid "Whether to sort events into chronological order."
 msgid "Families are not in chronological order"
 msgstr "Có liệt kê sự kiện theo thời gian không. "
 
@@ -39619,19 +38863,16 @@ msgstr ""
 
 #: ../gramps/plugins/tool/verify.py:2589
 #, fuzzy
-#| msgid "Personal events of the children"
 msgid "Person has events with role Unknown"
 msgstr "Sự kiện cá nhân của con cái "
 
 #: ../gramps/plugins/tool/verify.py:2602
 #, fuzzy
-#| msgid "Whether to sort events into chronological order."
 msgid "Family events are not in chronological order"
 msgstr "Có liệt kê sự kiện theo thời gian không. "
 
 #: ../gramps/plugins/tool/verify.py:2615
 #, fuzzy
-#| msgid "Whether to sort events into chronological order."
 msgid "Person events are not in chronological order"
 msgstr "Có liệt kê sự kiện theo thời gian không. "
 
@@ -40382,7 +39623,6 @@ msgstr "Hiển thị cho thấy tât cả các vị trí sự kiện trong CSDL.
 
 #: ../gramps/plugins/view/geomoves.py:209
 #, fuzzy
-#| msgid "Descendance of the active person."
 msgid "Descendants of the active person."
 msgstr "Hậu duệ của một người đang xem"
 
@@ -40392,7 +39632,6 @@ msgstr "GeoMoves"
 
 #: ../gramps/plugins/view/geomoves.py:601
 #, fuzzy, python-format
-#| msgid "All descendance for %s"
 msgid "All descendants for %s"
 msgstr "Tất cả hậu duệ của %s "
 
@@ -40822,7 +40061,6 @@ msgstr "Thêm con vào gia đình "
 #: ../gramps/plugins/view/relview.py:1172
 #: ../gramps/plugins/view/relview.py:1704
 #, fuzzy
-#| msgid "Add an existing person as a child of the family"
 msgid "Select an existing person as a child of the family"
 msgstr "Thêm một người đang có làm con của một gia đình "
 
@@ -41091,7 +40329,6 @@ msgstr "Tường thuật "
 #: ../gramps/plugins/webreport/basepage.py:904
 #: ../gramps/plugins/webreport/basepage.py:974
 #, fuzzy, python-format
-#| msgid "%(str1)s: %(str2)s"
 msgid "(%(str1)s) %(str2)s"
 msgstr "%(str1)s: %(str2)s"
 
@@ -41199,7 +40436,6 @@ msgstr " [Nhấp để đi]"
 
 #: ../gramps/plugins/webreport/basepage.py:2976
 #, fuzzy
-#| msgid "Latter-Day Saints/ LDS Ordinance"
 msgid "Latter-day Saints/ LDS Ordinance"
 msgstr "Latter-Day Saints/ LDS Ordinance"
 
@@ -41433,7 +40669,6 @@ msgstr "Địa điểm gia đình cho %s"
 
 #: ../gramps/plugins/webreport/heatmap.py:180
 #, fuzzy
-#| msgid "Creating event pages"
 msgid "Creating heatmap pages for events"
 msgstr "Tạo trang sự kiện "
 
@@ -41444,7 +40679,6 @@ msgstr ""
 
 #: ../gramps/plugins/webreport/heatmap.py:246
 #, fuzzy
-#| msgid "Name"
 msgctxt "Event Name"
 msgid "Name"
 msgstr "Tên "
@@ -41461,7 +40695,6 @@ msgstr "Địa điểm bắt đầu bằng chữ %s"
 #: ../gramps/plugins/webreport/heatmap.py:440
 #: ../gramps/plugins/webreport/heatmap.py:572
 #, fuzzy, python-format
-#| msgid "Test the selected filter"
 msgid "Heatmap for %s within the selected filter"
 msgstr "Thử lọc đã chọn "
 
@@ -41472,7 +40705,6 @@ msgstr ""
 
 #: ../gramps/plugins/webreport/heatmap.py:378
 #, fuzzy
-#| msgid "Surname"
 msgctxt "Name"
 msgid "Surname"
 msgstr "Họ "
@@ -41492,7 +40724,6 @@ msgstr ""
 #: ../gramps/plugins/webreport/heatmap.py:630
 #: ../gramps/plugins/webreport/heatmap.py:640
 #, fuzzy
-#| msgid "Delete the selected filter"
 msgid " which has no event for the selected filter."
 msgstr "Xóa bộ lọc chọn "
 
@@ -41582,21 +40813,18 @@ msgstr ""
 
 #: ../gramps/plugins/webreport/media.py:736
 #, fuzzy, python-format
-#| msgid "%(person)s was restored to the family of %(family)s\n"
 msgctxt "idx"
 msgid "%(idx)s - for family: %(family)s"
 msgstr "%(person)s được khôi phục cho gia đình của %(family)s\n"
 
 #: ../gramps/plugins/webreport/media.py:760
 #, fuzzy, python-format
-#| msgid "%(eventtype)s : %(name)s"
 msgctxt "name"
 msgid "%(idx)s - for event: %(event)s: %(name)s"
 msgstr "%(eventtype)s : %(name)s"
 
 #: ../gramps/plugins/webreport/media.py:775
 #, fuzzy, python-format
-#| msgid "%(date)s - %(place)s."
 msgctxt "idx"
 msgid "%(idx)s - for place: %(place)s"
 msgstr "%(date)s - %(place)s."
@@ -41699,13 +40927,11 @@ msgstr "Báo cáo tường thuật web site "
 
 #: ../gramps/plugins/webreport/narrativeweb.py:2111
 #, fuzzy
-#| msgid "Store web pages in .tar.gz archive"
 msgid "Store website in .tar.gz archive"
 msgstr "Chứa trang web dạng lưu trữ .tar.gz "
 
 #: ../gramps/plugins/webreport/narrativeweb.py:2112
 #, fuzzy
-#| msgid "Whether to store the web pages in an archive file"
 msgid "Whether to store the website in an archive file"
 msgstr "Có lưu trữ trang web dạng tập tin lưu trữ không "
 
@@ -41720,19 +40946,16 @@ msgstr "Cây gia đình của tôi "
 
 #: ../gramps/plugins/webreport/narrativeweb.py:2127
 #, fuzzy
-#| msgid "Web site title"
 msgid "Website title"
 msgstr "Tiêu đề site "
 
 #: ../gramps/plugins/webreport/narrativeweb.py:2128
 #, fuzzy
-#| msgid "The title of the web site"
 msgid "The title of the website"
 msgstr "Tiêu đề của web site mới "
 
 #: ../gramps/plugins/webreport/narrativeweb.py:2133
 #, fuzzy
-#| msgid "Select filter to restrict people that appear on web site"
 msgid "Select filter to restrict people that appear on the website"
 msgstr "Chọn bộ lọc để hạn chế người xuât hiện ở web site "
 
@@ -41809,15 +41032,11 @@ msgstr "Kiểu dàn bài bình thường"
 
 #: ../gramps/plugins/webreport/narrativeweb.py:2222
 #, fuzzy
-#| msgid "Citation Referents Layout"
 msgid "Citation References Layout"
 msgstr "Trình bày tham chiếu trích dẫn"
 
 #: ../gramps/plugins/webreport/narrativeweb.py:2228
 #, fuzzy
-#| msgid ""
-#| "Determine the default layout for the Source Page's Citation Referents "
-#| "section"
 msgid ""
 "Specify the default layout for the Citation References section on the source "
 "page"
@@ -41842,7 +41061,6 @@ msgstr ""
 
 #: ../gramps/plugins/webreport/narrativeweb.py:2245
 #, fuzzy
-#| msgid "This is a secure site (https)"
 msgid "This is a secure site (HTTPS)"
 msgstr "Đây là site có bảo mật (https)"
 
@@ -41865,13 +41083,11 @@ msgstr ""
 
 #: ../gramps/plugins/webreport/narrativeweb.py:2255
 #, fuzzy
-#| msgid "The maximum number of ancestors to include."
 msgid "The maximum number of rows to include in an index page"
 msgstr "Số tổ tiên tối đa đưa vào. "
 
 #: ../gramps/plugins/webreport/narrativeweb.py:2259
 #, fuzzy
-#| msgid "Allow editing database owner information."
 msgid "Allow internet indexation."
 msgstr "Cho phép chỉnh CSDL từ CSDL "
 
@@ -41917,7 +41133,6 @@ msgstr "Sắp xếp con theo thứ tự sinh "
 
 #: ../gramps/plugins/webreport/narrativeweb.py:2317
 #, fuzzy
-#| msgid "Whether to display children in birth order or in entry order?"
 msgid "Whether to display children in birth order or in entry order."
 msgstr "Có hiện con cái theo thứ tự sinh hay thứ tự nhập? "
 
@@ -41927,7 +41142,6 @@ msgstr "Chúng tôi có hiện tọa độ trong danh sách địa diểm không
 
 #: ../gramps/plugins/webreport/narrativeweb.py:2325
 #, fuzzy
-#| msgid "Whether to display latitude/longitude in the places list?"
 msgid "Whether to display latitude/longitude in the places list."
 msgstr "Có hiện kinh độ/vĩ độ cho các địa điểm trong danh sách không? "
 
@@ -42210,15 +41424,11 @@ msgstr "Có đưa cột cha mẹ vào không "
 
 #: ../gramps/plugins/webreport/narrativeweb.py:2584
 #, fuzzy
-#| msgid "Include half and/ or step-siblings on the individual pages"
 msgid "Include half and/or step-siblings on the individual pages"
 msgstr "Đựa anh chị em cùng cha  hay cùng mẹ vào trang cá nhân "
 
 #: ../gramps/plugins/webreport/narrativeweb.py:2588
 #, fuzzy
-#| msgid ""
-#| "Whether to include half and/ or step-siblings with the parents and "
-#| "siblings"
 msgid ""
 "Whether to include half and/or step-siblings with the parents and siblings"
 msgstr "Có đưa anh chị em cùng mẹ hoặc cha hay anh chị em kế vào không"
@@ -42241,13 +41451,11 @@ msgstr "Thêm danh sách sự kiện hoàn chỉnh và trang liên quan vào hay
 
 #: ../gramps/plugins/webreport/narrativeweb.py:2611
 #, fuzzy
-#| msgid "Include other events"
 msgid "Include other roles"
 msgstr "Gồm các sự kiện khác"
 
 #: ../gramps/plugins/webreport/narrativeweb.py:2612
 #, fuzzy
-#| msgid "Gramplet showing the notes for an event"
 msgid "Include persons with other roles to an event"
 msgstr "Gramplet hiển thị ghi chú sự kiện "
 
@@ -42258,7 +41466,6 @@ msgstr "Đưa trang nguồn vào"
 
 #: ../gramps/plugins/webreport/narrativeweb.py:2616
 #, fuzzy
-#| msgid "Whether or not to include the places Pages."
 msgid "Whether or not to include the place pages."
 msgstr "Có đưa trang trang địa điểm vào không."
 
@@ -42269,19 +41476,16 @@ msgstr "Đưa trang nguồn vào"
 
 #: ../gramps/plugins/webreport/narrativeweb.py:2620
 #, fuzzy
-#| msgid "Whether or not to include the places Pages."
 msgid "Whether or not to include the unused place pages."
 msgstr "Có đưa trang trang địa điểm vào không."
 
 #: ../gramps/plugins/webreport/narrativeweb.py:2623
 #, fuzzy
-#| msgid "Include sources pages"
 msgid "Include source pages"
 msgstr "Đưa trang nguồn vào"
 
 #: ../gramps/plugins/webreport/narrativeweb.py:2624
 #, fuzzy
-#| msgid "Whether or not to include the sources Pages."
 msgid "Whether or not to include the source pages."
 msgstr "Có đưa trang trang nguồn vào không."
 
@@ -42291,7 +41495,6 @@ msgstr "Đưa trang kho vào "
 
 #: ../gramps/plugins/webreport/narrativeweb.py:2628
 #, fuzzy
-#| msgid "Whether or not to include the Repository Pages."
 msgid "Whether or not to include the repository pages."
 msgstr "Có đưa trang trang kho tư liệu vào không."
 
@@ -42386,9 +41589,6 @@ msgstr "Tuỳ chọn bản đồ Google/ gia đình "
 
 #: ../gramps/plugins/webreport/narrativeweb.py:2711
 #, fuzzy
-#| msgid ""
-#| "Select which option that you would like to have for the Google Maps "
-#| "Family Map pages..."
 msgid ""
 "Select which option that you would like to have for the Google Maps family-"
 "map pages..."
@@ -42402,7 +41602,6 @@ msgstr "Khóa API bản đồ Google"
 
 #: ../gramps/plugins/webreport/narrativeweb.py:2720
 #, fuzzy
-#| msgid "The API key used for the Google maps"
 msgid ""
 "The API key used for the Google maps.\n"
 "This key is mandatory and must be valid"
@@ -42411,7 +41610,6 @@ msgstr "Khóa API được dùng cho bản đồ G"
 #: ../gramps/plugins/webreport/narrativeweb.py:2732
 #: ../gramps/plugins/webreport/narrativeweb.py:2772
 #, fuzzy
-#| msgid "Google maps API key"
 msgid "How to get the API key"
 msgstr "Khóa API bản đồ Google"
 
@@ -42450,13 +41648,11 @@ msgstr ""
 
 #: ../gramps/plugins/webreport/narrativeweb.py:2757
 #, fuzzy
-#| msgid "Google maps API key"
 msgid "Stamen maps API key"
 msgstr "Khóa API bản đồ Google"
 
 #: ../gramps/plugins/webreport/narrativeweb.py:2760
 #, fuzzy
-#| msgid "The API key used for the Google maps"
 msgid ""
 "The API key used for the Stamen maps.\n"
 "This key is mandatory and must be valid"
@@ -42470,14 +41666,12 @@ msgstr ""
 
 #: ../gramps/plugins/webreport/narrativeweb.py:2792
 #, fuzzy, python-format
-#| msgid "Died %(month_year)s (%(age)s)."
 msgctxt "val"
 msgid "in %(inipth)s (%(val)s)"
 msgstr "Chết vào %(month_year)s. (%(age)s tuổi)."
 
 #: ../gramps/plugins/webreport/narrativeweb.py:2793
 #, fuzzy
-#| msgid "Dates"
 msgid "latest"
 msgstr "Ngày "
 
@@ -42497,13 +41691,11 @@ msgstr ""
 
 #: ../gramps/plugins/webreport/narrativeweb.py:2817
 #, fuzzy
-#| msgid "Other inclusion (CMS, Web Calendar, Php)"
 msgid "Other inclusion (CMS, web calendar, PHP)"
 msgstr "Đưa vào các site dạng khác (CMS, Web Calendar, Php)"
 
 #: ../gramps/plugins/webreport/narrativeweb.py:2821
 #, fuzzy
-#| msgid "Do we include these pages in a cms web ?"
 msgid "Do we include these pages in a CMS web?"
 msgstr "Bạn có đưa các trang này vào một site dùng CMS?"
 
@@ -42513,7 +41705,6 @@ msgstr "URI"
 
 #: ../gramps/plugins/webreport/narrativeweb.py:2830
 #, fuzzy
-#| msgid "Where do you place your web site ? default = /NAVWEB"
 msgid "Where do you place your website? default = /NAVWEB"
 msgstr "Bạn sẽ đặt web site của bạn ở đâu? Mặc định là = /NAVWEB"
 
@@ -42660,31 +41851,26 @@ msgstr ""
 
 #: ../gramps/plugins/webreport/narrativeweb.py:3223
 #, fuzzy
-#| msgid "Place Map Options"
 msgid "HeatMap Options"
 msgstr "Tuỳ chọn của bản đồ vị trí"
 
 #: ../gramps/plugins/webreport/narrativeweb.py:3226
 #, fuzzy
-#| msgid "Include event pages"
 msgid "Include heatmap pages"
 msgstr "Gồm trang sự kiện "
 
 #: ../gramps/plugins/webreport/narrativeweb.py:3227
 #, fuzzy
-#| msgid "Whether to include alternate names for parents."
 msgid "Whether to include heatmap pages for events"
 msgstr "Có đưa tên khác của cha mẹ không. "
 
 #: ../gramps/plugins/webreport/narrativeweb.py:3233
 #, fuzzy
-#| msgid "Font size"
 msgid "Point size"
 msgstr "Cỡ font "
 
 #: ../gramps/plugins/webreport/narrativeweb.py:3234
 #, fuzzy
-#| msgid "The size of note text, in points."
 msgid ""
 "Set the size of the heatmap points.\n"
 "Default: 8"
@@ -42702,7 +41888,6 @@ msgstr ""
 
 #: ../gramps/plugins/webreport/narrativeweb.py:3241
 #, fuzzy
-#| msgid "Zoom In"
 msgid "Zoom"
 msgstr "Phóng to "
 
@@ -42738,12 +41923,6 @@ msgstr "Theo dõi %s"
 
 #: ../gramps/plugins/webreport/person.py:1064
 #, fuzzy
-#| msgid ""
-#| "This map page represents that person and any descendants with all of "
-#| "their event/ places. If you place your mouse over the marker it will "
-#| "display the place name. The markers and the Reference list are sorted in "
-#| "date order (if any?). Clicking on a place&#8217;s name in the Reference "
-#| "section will take you to that place&#8217;s page."
 msgid ""
 "This map page represents that person and any descendants with all of their "
 "event/places. If you place your mouse over the marker it will display the "
@@ -42817,7 +41996,6 @@ msgstr ""
 #: ../gramps/plugins/webreport/place.py:348
 #: ../gramps/plugins/webreport/place.py:360
 #, fuzzy
-#| msgid "Name"
 msgctxt "Place Name"
 msgid "Name"
 msgstr "Tên "
@@ -42825,7 +42003,6 @@ msgstr "Tên "
 #: ../gramps/plugins/webreport/place.py:349
 #: ../gramps/plugins/webreport/place.py:361
 #, fuzzy
-#| msgid "State/Province:"
 msgid "State/Province"
 msgstr "Tiểu bang/ Tỉnh: "
 
@@ -42848,7 +42025,6 @@ msgstr ""
 
 #: ../gramps/plugins/webreport/repository.py:177
 #, fuzzy
-#| msgid "Name"
 msgctxt "Repository"
 msgid "Name"
 msgstr "Tên "
@@ -42912,17 +42088,11 @@ msgstr "Số người "
 
 #: ../gramps/plugins/webreport/surnamelist.py:302
 #, fuzzy, python-brace-format
-#| msgid "Surnames beginning with letter %s"
 msgid "Surnames beginning with letter '{letter}' {char}"
 msgstr "Họ bắt đầu bằng ký tự %s"
 
 #: ../gramps/plugins/webreport/thumbnail.py:128
 #, fuzzy
-#| msgid ""
-#| "This page displays a indexed list of all the media objects in this "
-#| "database.  It is sorted by media title.  There is an index of all the "
-#| "media objects in this database.  Clicking on a thumbnail will take you to "
-#| "that image&#8217;s page."
 msgid ""
 "This page displays a indexed list of all the media objects in this database. "
 "It is sorted by media title. There is an index of all the media objects in "
