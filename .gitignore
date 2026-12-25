@@ -8,6 +8,9 @@ dist/
 
 # Gramps
 docs/_build/
+docs/wip/
+__pycache__/
+
 
 # Gramps AIO build artifacts
 aio/grampsaio64.nsi
